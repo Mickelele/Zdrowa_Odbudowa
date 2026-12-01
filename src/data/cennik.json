@@ -1,5 +1,5 @@
 {
-  "aktualizacja": "2026-11-29T14:51:55+01:00",
+  "aktualizacja": "2026-12-02T00:17:57+01:00",
   "zrodlo": "https://booksy.com/pl-pl/285951_zdrowa-odbudowa_fryzjer_4285_kobylka",
   "kategorie": [
     {
@@ -40,8 +40,8 @@
               "czasMin": 90
             },
             {
-              "nazwa": "Włosy do ramion",
-              "cena": 170,
+              "nazwa": "Włosy do łopatek",
+              "cena": 250,
               "cenaPromo": null,
               "najnizszaCena30d": null,
               "cenaTekst": null,
@@ -49,8 +49,8 @@
               "czasMin": 90
             },
             {
-              "nazwa": "Włosy do łopatek",
-              "cena": 250,
+              "nazwa": "Włosy do ramion",
+              "cena": 170,
               "cenaPromo": null,
               "najnizszaCena30d": null,
               "cenaTekst": null,
@@ -68,8 +68,8 @@
           "opis": "Usługa zawiera koloryzację odrostu do 3 cm na ciemny kolor. \nUsługa zawiera położenie farby na odrost + melaksacja po całej długości włosa + modelowanie lub stylizacje. \n\nDo zobaczenia :)",
           "warianty": [
             {
-              "nazwa": "PIERWSZA WIZYTA",
-              "cena": 350,
+              "nazwa": "STAŁY KLIENT",
+              "cena": 250,
               "cenaPromo": null,
               "najnizszaCena30d": null,
               "cenaTekst": null,
@@ -77,8 +77,8 @@
               "czasMin": 120
             },
             {
-              "nazwa": "STAŁY KLIENT",
-              "cena": 250,
+              "nazwa": "PIERWSZA WIZYTA",
+              "cena": 350,
               "cenaPromo": null,
               "najnizszaCena30d": null,
               "cenaTekst": null,
@@ -128,19 +128,19 @@
               "czasMin": 180
             },
             {
-              "nazwa": "Włosy do talii",
-              "cena": 750,
-              "cenaPromo": 675,
-              "najnizszaCena30d": 750,
+              "nazwa": "Włosy do ramion",
+              "cena": 550,
+              "cenaPromo": 495,
+              "najnizszaCena30d": 550,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 180
             },
             {
-              "nazwa": "Włosy do ramion",
-              "cena": 550,
-              "cenaPromo": 495,
-              "najnizszaCena30d": 550,
+              "nazwa": "Włosy do talii",
+              "cena": 750,
+              "cenaPromo": 675,
+              "najnizszaCena30d": 750,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 180
@@ -207,8 +207,8 @@
               "czasMin": 120
             },
             {
-              "nazwa": "Włosy do łopatek",
-              "cena": 390,
+              "nazwa": "Włosy do ramion",
+              "cena": 290,
               "cenaPromo": null,
               "najnizszaCena30d": null,
               "cenaTekst": null,
@@ -216,8 +216,8 @@
               "czasMin": 120
             },
             {
-              "nazwa": "Włosy do ramion",
-              "cena": 290,
+              "nazwa": "Włosy do łopatek",
+              "cena": 390,
               "cenaPromo": null,
               "najnizszaCena30d": null,
               "cenaTekst": null,
@@ -234,8 +234,8 @@
           "opis": "**Koloryzacja wielotonowa** jest to technika koloryzacji (inaczej również koloryzacja 3D), w której stosuje się co najmniej dwa kolory bazowe. Dzięki tej koloryzacji kolor jest głębszy, bardziej naturalny i nie jest \"płaski\".  W tej usłudze wliczamy rówież farbowanie odrostu na inny kolor niż reszta włosów po długości. \n\n*   Do ceny może zostać doliczone 50-100 zł za gęstość lub dodatkową długość włosa\n\n**Do koloryzacji powyżej 500 zł strzyżenie (opcja dostępna tylko u Agnieszki) oraz ochrona PLEX są dostępnew w prezencie**",
           "warianty": [
             {
-              "nazwa": "Włosy do łopatek",
-              "cena": 450,
+              "nazwa": "Włosy do ramion",
+              "cena": 350,
               "cenaPromo": null,
               "najnizszaCena30d": null,
               "cenaTekst": null,
@@ -252,8 +252,8 @@
               "czasMin": 120
             },
             {
-              "nazwa": "Włosy do ramion",
-              "cena": 350,
+              "nazwa": "Włosy do łopatek",
+              "cena": 450,
               "cenaPromo": null,
               "najnizszaCena30d": null,
               "cenaTekst": null,
@@ -418,8 +418,8 @@
               "czasMin": 120
             },
             {
-              "nazwa": "Włosy do łopatek",
-              "cena": 250,
+              "nazwa": "Włosy do talii",
+              "cena": 300,
               "cenaPromo": null,
               "najnizszaCena30d": null,
               "cenaTekst": null,
@@ -427,8 +427,8 @@
               "czasMin": 150
             },
             {
-              "nazwa": "Włosy do talii",
-              "cena": 300,
+              "nazwa": "Włosy do łopatek",
+              "cena": 250,
               "cenaPromo": null,
               "najnizszaCena30d": null,
               "cenaTekst": null,
@@ -597,8 +597,8 @@
               "czasMin": 180
             },
             {
-              "nazwa": "Włosy do łopatek",
-              "cena": 690,
+              "nazwa": "Włosy do talii",
+              "cena": 850,
               "cenaPromo": null,
               "najnizszaCena30d": null,
               "cenaTekst": null,
@@ -606,8 +606,8 @@
               "czasMin": 210
             },
             {
-              "nazwa": "Włosy do talii",
-              "cena": 850,
+              "nazwa": "Włosy do łopatek",
+              "cena": 690,
               "cenaPromo": null,
               "najnizszaCena30d": null,
               "cenaTekst": null,
@@ -914,19 +914,19 @@
               "czasMin": 60
             },
             {
-              "nazwa": "MAKIJAŻ ŚLUBNY / PRÓBA",
-              "cena": 300,
-              "cenaPromo": 270,
-              "najnizszaCena30d": 300,
+              "nazwa": "MAKIJAŻ  OKOLICZNOŚCIOWY",
+              "cena": 280,
+              "cenaPromo": 252,
+              "najnizszaCena30d": 280,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 90
             },
             {
-              "nazwa": "MAKIJAŻ  OKOLICZNOŚCIOWY",
-              "cena": 280,
-              "cenaPromo": 252,
-              "najnizszaCena30d": 280,
+              "nazwa": "MAKIJAŻ ŚLUBNY / PRÓBA",
+              "cena": 300,
+              "cenaPromo": 270,
+              "najnizszaCena30d": 300,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 90
