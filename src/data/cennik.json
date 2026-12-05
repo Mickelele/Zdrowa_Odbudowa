@@ -1,5 +1,5 @@
 {
-  "aktualizacja": "2026-12-04T06:38:23+01:00",
+  "aktualizacja": "2026-12-05T14:54:26+01:00",
   "zrodlo": "https://booksy.com/pl-pl/285951_zdrowa-odbudowa_fryzjer_4285_kobylka",
   "kategorie": [
     {
@@ -68,8 +68,8 @@
           "opis": "Usługa zawiera koloryzację odrostu do 3 cm na ciemny kolor. \nUsługa zawiera położenie farby na odrost + melaksacja po całej długości włosa + modelowanie lub stylizacje. \n\nDo zobaczenia :)",
           "warianty": [
             {
-              "nazwa": "STAŁY KLIENT",
-              "cena": 250,
+              "nazwa": "PIERWSZA WIZYTA",
+              "cena": 350,
               "cenaPromo": null,
               "najnizszaCena30d": null,
               "cenaTekst": null,
@@ -77,8 +77,8 @@
               "czasMin": 120
             },
             {
-              "nazwa": "PIERWSZA WIZYTA",
-              "cena": 350,
+              "nazwa": "STAŁY KLIENT",
+              "cena": 250,
               "cenaPromo": null,
               "najnizszaCena30d": null,
               "cenaTekst": null,
@@ -207,19 +207,19 @@
               "czasMin": 120
             },
             {
-              "nazwa": "Włosy do ramion",
-              "cena": 290,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
+              "nazwa": "Włosy do talii",
+              "cena": 490,
+              "cenaPromo": 441,
+              "najnizszaCena30d": 490,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 120
             },
             {
-              "nazwa": "Włosy do talii",
-              "cena": 490,
-              "cenaPromo": 441,
-              "najnizszaCena30d": 490,
+              "nazwa": "Włosy do ramion",
+              "cena": 290,
+              "cenaPromo": null,
+              "najnizszaCena30d": null,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 120
@@ -243,19 +243,19 @@
               "czasMin": 120
             },
             {
-              "nazwa": "Włosy do łopatek",
-              "cena": 450,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
+              "nazwa": "Włosy do talii",
+              "cena": 550,
+              "cenaPromo": 495,
+              "najnizszaCena30d": 550,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 120
             },
             {
-              "nazwa": "Włosy do talii",
-              "cena": 550,
-              "cenaPromo": 495,
-              "najnizszaCena30d": 550,
+              "nazwa": "Włosy do łopatek",
+              "cena": 450,
+              "cenaPromo": null,
+              "najnizszaCena30d": null,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 120
@@ -597,8 +597,8 @@
               "czasMin": 180
             },
             {
-              "nazwa": "Włosy do łopatek",
-              "cena": 690,
+              "nazwa": "Włosy do talii",
+              "cena": 850,
               "cenaPromo": null,
               "najnizszaCena30d": null,
               "cenaTekst": null,
@@ -606,8 +606,8 @@
               "czasMin": 210
             },
             {
-              "nazwa": "Włosy do talii",
-              "cena": 850,
+              "nazwa": "Włosy do łopatek",
+              "cena": 690,
               "cenaPromo": null,
               "najnizszaCena30d": null,
               "cenaTekst": null,
@@ -1048,7 +1048,7 @@
           "opis": "Jeżeli nie jesteś przekonana jaki zabieg lub kolor będzie dla Ciebie odpowiedni, zapraszamy na BEZPŁATNĄ I NIEZOBOWIĄZUJĄCĄ konsultację z naszym specjalistą od zabiegów i koloryzacji.",
           "warianty": [
             {
-              "nazwa": "KONSULTACJA (KOLORYZACJA)",
+              "nazwa": "KONSULTACJA (ZABIEG I/LUB KOLORYZACJA)",
               "cena": null,
               "cenaPromo": null,
               "najnizszaCena30d": null,
@@ -1057,7 +1057,7 @@
               "czasMin": 15
             },
             {
-              "nazwa": "KONSULTACJA (ZABIEG I/LUB KOLORYZACJA)",
+              "nazwa": "KONSULTACJA (KOLORYZACJA)",
               "cena": null,
               "cenaPromo": null,
               "najnizszaCena30d": null,
