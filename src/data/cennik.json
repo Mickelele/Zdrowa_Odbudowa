@@ -1,5 +1,5 @@
 {
-  "aktualizacja": "2026-12-06T15:03:12+01:00",
+  "aktualizacja": "2026-12-07T17:29:02+01:00",
   "zrodlo": "https://booksy.com/pl-pl/285951_zdrowa-odbudowa_fryzjer_4285_kobylka",
   "kategorie": [
     {
@@ -31,15 +31,6 @@
           "opis": "Jeżeli Twój blond nie jest już chłodnym blondem, brąz przechodzi w rudości, a jeszcze nie chcesz ponawiać koloryzacji permanentnej- ta usługa jest dla Ciebie! Usługa obejmuje tonowanie całej długości włosa, mycie i modelowanie.\n\nEfekt koloryzacji utrzymuje się około trzech miesięcy.\n\nKoloryzacja tonerami pokrywa około 70 % siwizny.\n\n*   Do ceny może zostać doliczone 50-100 zł za gęstość lub dodatkową długość włosa\n\n**Do koloryzacji powyżej 500 zł strzyżenie (opcja dostępna tylko u Agnieszki) oraz ochrona PLEX są dostępnew w prezencie**",
           "warianty": [
             {
-              "nazwa": "Włosy do talii",
-              "cena": 350,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
-              "cenaTekst": null,
-              "odCeny": false,
-              "czasMin": 90
-            },
-            {
               "nazwa": "Włosy do łopatek",
               "cena": 250,
               "cenaPromo": null,
@@ -51,6 +42,15 @@
             {
               "nazwa": "Włosy do ramion",
               "cena": 170,
+              "cenaPromo": null,
+              "najnizszaCena30d": null,
+              "cenaTekst": null,
+              "odCeny": false,
+              "czasMin": 90
+            },
+            {
+              "nazwa": "Włosy do talii",
+              "cena": 350,
               "cenaPromo": null,
               "najnizszaCena30d": null,
               "cenaTekst": null,
@@ -119,6 +119,15 @@
           "opis": "Wybierz tą usługę jeżeli pragniesz rozjaśnić swoje włosy metodą całościową , pasemkami lub refleksami. W tą usługę  wlicza się balejaż niteczkowy / refleksy / pojaśnienia min 50 % oraz ODROST , TONOWANIE i MODELOWANIE/LOKI/FALE\n\n\n* Do ceny może zostać doliczone 50-100 zł za gęstość lub dodatkową długość włosa \n\n**Do koloryzacji powyżej 500 zł strzyżenie (opcja dostępna tylko u Agnieszki) oraz ochrona PLEX są dostępnew w prezencie**",
           "warianty": [
             {
+              "nazwa": "Włosy do łopatek",
+              "cena": 650,
+              "cenaPromo": 585,
+              "najnizszaCena30d": 650,
+              "cenaTekst": null,
+              "odCeny": false,
+              "czasMin": 180
+            },
+            {
               "nazwa": "Włosy do ramion",
               "cena": 550,
               "cenaPromo": 495,
@@ -132,15 +141,6 @@
               "cena": 750,
               "cenaPromo": 675,
               "najnizszaCena30d": 750,
-              "cenaTekst": null,
-              "odCeny": false,
-              "czasMin": 180
-            },
-            {
-              "nazwa": "Włosy do łopatek",
-              "cena": 650,
-              "cenaPromo": 585,
-              "najnizszaCena30d": 650,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 180
@@ -160,19 +160,19 @@
           "opis": "Usługa polega na dekoloryzacji odrostu oraz tonowaniu reszty włosa. Jeżeli chcesz zrobić również refleksy lub pojaśnienia - wybierz usługę POJAŚNIENIA. \n \n\n* Do ceny może zostać doliczone 50-100 zł za gęstość lub dodatkową długość włosa \n\n**Do koloryzacji powyżej 500 zł strzyżenie (opcja dostępna tylko u Agnieszki) oraz ochrona PLEX są dostępnew w prezencie**",
           "warianty": [
             {
-              "nazwa": "Włosy do ramion",
-              "cena": 450,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
+              "nazwa": "Włosy do łopatek",
+              "cena": 590,
+              "cenaPromo": 531,
+              "najnizszaCena30d": 590,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 180
             },
             {
-              "nazwa": "Włosy do łopatek",
-              "cena": 590,
-              "cenaPromo": 531,
-              "najnizszaCena30d": 590,
+              "nazwa": "Włosy do ramion",
+              "cena": 450,
+              "cenaPromo": null,
+              "najnizszaCena30d": null,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 180
@@ -198,19 +198,19 @@
           "opis": "Koloryzacja jednotonowa to pokrycie całych włosów farbą permanentną - jednym odcieniem farby po całej długości. \n\n*   Do ceny może zostać doliczone 50-100 zł za gęstość lub dodatkową długość włosa\n\n**Do koloryzacji powyżej 500 zł strzyżenie (opcja dostępna tylko u Agnieszki) oraz ochrona PLEX są dostępnew w prezencie**",
           "warianty": [
             {
-              "nazwa": "Włosy do ramion",
-              "cena": 290,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
+              "nazwa": "Włosy do talii",
+              "cena": 490,
+              "cenaPromo": 441,
+              "najnizszaCena30d": 490,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 120
             },
             {
-              "nazwa": "Włosy do talii",
-              "cena": 490,
-              "cenaPromo": 441,
-              "najnizszaCena30d": 490,
+              "nazwa": "Włosy do ramion",
+              "cena": 290,
+              "cenaPromo": null,
+              "najnizszaCena30d": null,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 120
@@ -234,6 +234,15 @@
           "opis": "**Koloryzacja wielotonowa** jest to technika koloryzacji (inaczej również koloryzacja 3D), w której stosuje się co najmniej dwa kolory bazowe. Dzięki tej koloryzacji kolor jest głębszy, bardziej naturalny i nie jest \"płaski\".  W tej usłudze wliczamy rówież farbowanie odrostu na inny kolor niż reszta włosów po długości. \n\n*   Do ceny może zostać doliczone 50-100 zł za gęstość lub dodatkową długość włosa\n\n**Do koloryzacji powyżej 500 zł strzyżenie (opcja dostępna tylko u Agnieszki) oraz ochrona PLEX są dostępnew w prezencie**",
           "warianty": [
             {
+              "nazwa": "Włosy do talii",
+              "cena": 550,
+              "cenaPromo": 495,
+              "najnizszaCena30d": 550,
+              "cenaTekst": null,
+              "odCeny": false,
+              "czasMin": 120
+            },
+            {
               "nazwa": "Włosy do łopatek",
               "cena": 450,
               "cenaPromo": null,
@@ -247,15 +256,6 @@
               "cena": 350,
               "cenaPromo": null,
               "najnizszaCena30d": null,
-              "cenaTekst": null,
-              "odCeny": false,
-              "czasMin": 120
-            },
-            {
-              "nazwa": "Włosy do talii",
-              "cena": 550,
-              "cenaPromo": 495,
-              "najnizszaCena30d": 550,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 120
@@ -387,17 +387,35 @@
           ]
         },
         {
-          "nazwa": "MASKA NA CIEPŁO 🔥",
-          "opis": "Poznaj naszą maskę na ciepło  – profesjonalną, odbudowującą maskę do włosów , również po zabiegach chemicznych. To zaawansowana formuła, która przywraca włosom zdrowie, blask i miękkość już po pierwszym użyciu. Dzięki innowacyjnym składnikom, takim jak aminokwasy, białka, fibroina i nanokapsułki, maska intensywnie regeneruje włókna włosów, zapobiega łamliwości i chroni kolor. Idealna do stosowania po koloryzacji, dekoloryzacji czy innych zabiegach chemicznych. Przekonaj się, jak skutecznie możesz odbudować i wygładzić swoje włosy!\n\nJakie są jej najważniejsze cechy? -Intensywnie odbudowuje i regeneruje włosy po zabiegach chemicznych\n-Uzupełnia niedobory białek i aminokwasów w strukturze włosów\n-Przedłuża efekty zabiegów fryzjerskich, takich jak koloryzacja czy prostowanie\n-Wygładza włosy, ogranicza puszenie i nadaje im wyjątkowy połysk\n-Efekty widoczne już po pierwszej aplikacji\n\nZaawansowana formuła z fibroiną wzmacnia włókna włosów i przeciwdziała łamliwości\nNanokapsułki wnikają głęboko, odbudowując masę kapilarną i uzupełniając lipidy\nKationowe polimery tworzą ochronny film, zabezpieczając kolor włosów\nMaska aktywowana jest ciepłem – efekt potęguje użycie suszarki lub sauny do włosów\nOdpowiednia do wszystkich rodzajów włosów",
+          "nazwa": "RATUNEK DLA ZNISZCZONYCH WŁOSÓW 🌱",
+          "opis": "Idealny zabieg, gdy Twoje włosy potrzebują  REGENERACJI, ale są jeszcze za słabe na mocniejsze zabiegi na gorąco ✨\n\nREKONSTRUKCJA  Premium - Rekonstrukcja w 2 krokach.\n\nTo nie jest keratyna. To nie jest prostowanie. To jest prawdziwa odbudowa włosa od środka.\n\nCo robią te 2 kroki?\n\nSTEP 1 - ANTI-POROSIDADE\nWchodzi głęboko we włos, uzupełnia ubytki, odbudowuje masę włosową i zamyka porowatość. To jest ten moment, kiedy włos przestaje być jak \"guma\" i \"siano\".\n\nSTEP 2 - SELAMENTO DE CUTÍCULAS\nDomyka łuskę, wygładza, daje błysk i chroni włos przed dalszym niszczeniem. Włos staje się miękki, mocny i w końcu się nie puszy.\n\nDla kogo jest ta regeneracja?\n\n✔️ Masz włosy zniszczone po rozjaśnianiu I farbowaniu lub innych zabiegach chemicznych \n✔️ Włosy Ci się łamią, są suche, matowe, szorstkie w dotyku\n✔️ Boisz się lub nie chcesz zabiegów z prostownicą \n✔️ Czujesz, że żadna maska z drogerii już nie działa\n\nJak wygląda zabieg?\nBez prostownicy. Bez wysokiej temperatury. Bez prostowania.\nTylko 2 kroki, 35-40 minut i włosy, które w końcu wyglądają jak zdrowe.\n\nEfekt zobaczysz od razu po pierwszym zabiegu - włosy miękkie, błyszczące, łatwiejsze do rozczesania, mniej się łamią, a przy  serii już  tylko 2-3 zabiegów - włosy wracają do życia na serio ✨",
           "warianty": [
             {
-              "nazwa": null,
-              "cena": 150,
+              "nazwa": "Włosy do ramion",
+              "cena": 200,
               "cenaPromo": null,
               "najnizszaCena30d": null,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 60
+            },
+            {
+              "nazwa": "Włosy do łopatek",
+              "cena": 250,
+              "cenaPromo": null,
+              "najnizszaCena30d": null,
+              "cenaTekst": null,
+              "odCeny": false,
+              "czasMin": 60
+            },
+            {
+              "nazwa": "Włosy do talii",
+              "cena": 300,
+              "cenaPromo": null,
+              "najnizszaCena30d": null,
+              "cenaTekst": null,
+              "odCeny": false,
+              "czasMin": 90
             }
           ],
           "zdjecia": [
@@ -405,8 +423,8 @@
           ]
         },
         {
-          "nazwa": "KAUTERYZACJA WŁOSA",
-          "opis": "Zabieg to ratunek dla **najbardziej** uwrażliwionych włosów,  również tych po procesie rozjaśniania, **nieprzechodzących testu włosa.** \n\nRewitalizuje, nawilża i odżywia włosy zapewniając przy tym ochronę.\n\nMa za zadanie  redukować puszenie, elektryzowanie się włosów oraz na dłużej podtrzymuje  nawilżenie  we włosach. Efektywność tego zabiegu wyróżnia się tym, że jako jedyny z zabiegow na gorąco -  może   być wykonywany  bezpośrednio po koloryzacji.\nDzięki temu jest uznawany jako \"zabieg bankietowy\". \n\nJeśli chcesz poprawić nawilżenie , sprężystość i miękkość swoich włosów a zarazem nie chcesz trwale zmieniać struktury swojego włosa -  kauteryzacja  jest doskonałym wyborem, gdyż pozwala zachować naturalny skręt włosów. \n\nDodatkowym atutem zabiegu , jest również natychmiastowy efekt lustrzanego blasku. \n\nEfekt zabiegu utrzymuję się do 30 dni. Możesz stosować tak często jak potrzebujesz.\n\nBezpieczny dla kobiet w ciaży i w trakcie laktacji.\n\nUWAGI:\n\nMożliwa dopłata za włosy gęste **+50 zł** i za bardzo gęste **\\+ 100 zł**\n\n**Do wszystkich zabiegów wliczone jest już kosmetyczne podcięcie oraz pielęgnacja W PREZENCIE.**",
+          "nazwa": "KAUTERYZACJA WŁOSA✨",
+          "opis": "Rewitalizuje, nawilża i odżywia włosy zapewniając przy tym ochronę.\n\nMa za zadanie  redukować puszenie, elektryzowanie się włosów oraz na dłużej podtrzymuje  nawilżenie  we włosach. Efektywność tego zabiegu wyróżnia się tym, że jako jedyny z zabiegow na gorąco -  może   być wykonywany  bezpośrednio po koloryzacji.\nDzięki temu jest uznawany jako \"zabieg bankietowy\". \n\nJeśli chcesz poprawić nawilżenie , sprężystość i miękkość swoich włosów a zarazem nie chcesz trwale zmieniać struktury swojego włosa -  kauteryzacja  jest doskonałym wyborem, gdyż pozwala zachować naturalny skręt włosów. \n\nDodatkowym atutem zabiegu , jest również natychmiastowy efekt lustrzanego blasku ✨\n\nEfekt zabiegu utrzymuje się do 30 dni. Możesz stosować go tak często jak potrzebujesz.\n\nJest bezpieczny  dla kobiet w ciaży i w trakcie laktacji.\n\nUWAGI:\n\nMożliwa dopłata za włosy gęste **+50 zł** i za bardzo gęste **\\+ 100 zł**\n\n**Do wszystkich zabiegów wliczone jest już kosmetyczne podcięcie oraz pielęgnacja W PREZENCIE.**",
           "warianty": [
             {
               "nazwa": "Włosy do ramion",
@@ -418,8 +436,8 @@
               "czasMin": 120
             },
             {
-              "nazwa": "Włosy do łopatek",
-              "cena": 250,
+              "nazwa": "Włosy do talii",
+              "cena": 300,
               "cenaPromo": null,
               "najnizszaCena30d": null,
               "cenaTekst": null,
@@ -427,8 +445,8 @@
               "czasMin": 150
             },
             {
-              "nazwa": "Włosy do talii",
-              "cena": 300,
+              "nazwa": "Włosy do łopatek",
+              "cena": 250,
               "cenaPromo": null,
               "najnizszaCena30d": null,
               "cenaTekst": null,
@@ -448,6 +466,44 @@
           "zdjecia": [
             "/cennik/kauteryzacjawlosa/1.webp",
             "/cennik/kauteryzacjawlosa/2.webp"
+          ]
+        },
+        {
+          "nazwa": "RATUNEK 🛟 DLA WŁOSÓW KRĘCONYCH",
+          "opis": "Silna pielęgnacja  i nawilżenie dla włosów kręconych 🌱\nW końcu miłośniczki zdrowych fal i loków mogą  znaleźć u nas coś dla siebie 🫠 JEDYNA TAKA USŁUGA W KOBYŁCE ❌\n\n👉REKONSTRUKCJA PREMIUM\nbez prostownicy • bez prostowania\n\nJeżeli nie jesteś przekonana do zabiegów z użyciem prostownicy, masz włosy kręcone, falowane i nie zachwyca Cie efekt po delikatnej rekonstrukcji na zimno - TA OPCJA JEST DLA CIEBIE 🤍\n\nMam dla Was coś nowego - i wiemy, że wiele z Was na to czekało!\n\nREKONSTRUKCJA PREMIUM\n\n🫶To zabieg, który odbudowuje włosy od środka, a nie tylko je wygładza na chwilę.\n\n❌Bez prostownicy. Bez wysokiej temperatury. Bez prostowania.\n\nDla kogo?🧐\n\n✔️ Masz włosy mocno zniszczone po rozjaśnianiu, farbowaniu i innych zabiegach chemicznych\n✔️ Twoje włosy są porowate, łamią się, są jak „guma” na mokro, puszą się i nic ich nie nawilża\n✔️ Masz włosy kręcone / falowane i NIE chcesz ich prostować - chcesz tylko, żeby skręt był zdefiniowany, miękki i błyszczący\n✔️ Boisz się zabiegów z prostownicą na 220-230°C\n\nCo uzyskujemy podczas zabiegu ? 🌱\n\n🩷Krok 1 - ANTI-POROSIDADE\nUzupełnia ubytki w strukturze włosa, zamyka porowatość i odbudowuje masę włosową\n\n🩷Krok 2 - SELAMENTO DE CUTÍCULAS\nDomka łuskę, wygładza, daje błysk i chroni włos przed dalszym niszczeniem\n\nEfekt?\n\n🩷Włosy są miękkie, mocniejsze, błyszczące, mniej się łamią, łatwiej się rozczesują. A kręcone - w końcu mają ten ładny, sprężysty skręt, a nie puszenie.\n\n👉To jest idealna opcja PRZED koloryzacją, PO rozjaśnianiu albo po prostu jak czujesz, że Twoje włosy mają dość.\n\nZAPRASZAMY!",
+          "warianty": [
+            {
+              "nazwa": "Włosy do ramion",
+              "cena": 250,
+              "cenaPromo": null,
+              "najnizszaCena30d": null,
+              "cenaTekst": null,
+              "odCeny": false,
+              "czasMin": 90
+            },
+            {
+              "nazwa": "Włosy do łopatek",
+              "cena": 299,
+              "cenaPromo": null,
+              "najnizszaCena30d": null,
+              "cenaTekst": null,
+              "odCeny": false,
+              "czasMin": 120
+            },
+            {
+              "nazwa": "Włosy do talii",
+              "cena": 399,
+              "cenaPromo": null,
+              "najnizszaCena30d": null,
+              "cenaTekst": null,
+              "odCeny": false,
+              "czasMin": 150
+            }
+          ],
+          "zdjecia": [
+            "https://d375139ucebi94.cloudfront.net/region2/pl/285951/service_photos/7b296f4b1a374954b317314433b5b172.jpeg",
+            "https://d375139ucebi94.cloudfront.net/region2/pl/285951/service_photos/a87b7391138e4e739021d0ac1204d1b8.jpeg",
+            "https://d375139ucebi94.cloudfront.net/region2/pl/285951/service_photos/1153c963646841f18f5a7c5518f27aff.jpeg"
           ]
         }
       ]
@@ -597,8 +653,8 @@
               "czasMin": 180
             },
             {
-              "nazwa": "Włosy do talii",
-              "cena": 850,
+              "nazwa": "Włosy do łopatek",
+              "cena": 690,
               "cenaPromo": null,
               "najnizszaCena30d": null,
               "cenaTekst": null,
@@ -606,8 +662,8 @@
               "czasMin": 210
             },
             {
-              "nazwa": "Włosy do łopatek",
-              "cena": 690,
+              "nazwa": "Włosy do talii",
+              "cena": 850,
               "cenaPromo": null,
               "najnizszaCena30d": null,
               "cenaTekst": null,
