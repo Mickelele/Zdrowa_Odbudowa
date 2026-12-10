@@ -1,5 +1,5 @@
 {
-  "aktualizacja": "2026-12-09T19:34:09+01:00",
+  "aktualizacja": "2026-12-10T21:24:53+01:00",
   "zrodlo": "https://booksy.com/pl-pl/285951_zdrowa-odbudowa_fryzjer_4285_kobylka",
   "kategorie": [
     {
@@ -28,11 +28,11 @@
         },
         {
           "nazwa": "TONOWANIE",
-          "opis": "Jeżeli Twój blond nie jest już chłodnym blondem, brąz przechodzi w rudości, a jeszcze nie chcesz ponawiać koloryzacji permanentnej- ta usługa jest dla Ciebie! Usługa obejmuje tonowanie całej długości włosa, mycie i modelowanie.\n\nEfekt koloryzacji utrzymuje się około trzech miesięcy.\n\nKoloryzacja tonerami pokrywa około 70 % siwizny.\n\n*   Do ceny może zostać doliczone 50-100 zł za gęstość lub dodatkową długość włosa\n\n**Do koloryzacji powyżej 500 zł strzyżenie (opcja dostępna tylko u Agnieszki) oraz ochrona PLEX są dostępnew w prezencie**",
+          "opis": "Jeżeli Twój blond nie jest już chłodnym blondem, brąz przechodzi w rudości, a jeszcze nie chcesz ponawiać koloryzacji permanentnej i mieć mocno widocznego odrostu- ta usługa jest dla Ciebie! \n\nUsługa obejmuje tonowanie całej długości włosa, mycie i modelowanie.\n\nEfekt koloryzacji utrzymuje się około trzech miesięcy.\n\nKoloryzacja tonerami pokrywa około 70 % siwych włosów.",
           "warianty": [
             {
-              "nazwa": "Włosy do ramion",
-              "cena": 170,
+              "nazwa": "Włosy do talii",
+              "cena": 350,
               "cenaPromo": null,
               "najnizszaCena30d": null,
               "cenaTekst": null,
@@ -49,8 +49,8 @@
               "czasMin": 90
             },
             {
-              "nazwa": "Włosy do talii",
-              "cena": 350,
+              "nazwa": "Włosy do ramion",
+              "cena": 170,
               "cenaPromo": null,
               "najnizszaCena30d": null,
               "cenaTekst": null,
@@ -64,8 +64,108 @@
           ]
         },
         {
+          "nazwa": "FRONT BLOND | DELIKATNE POJAŚNIENIA",
+          "opis": "Nowoczesne rozjaśnienie frontów włosów do maksymalnej ilości 12 folii. \n\nIstnieje również możliwość rozłożenia pojaśnień, tak aby uzyskać delikatne rozjaśnienie calej fryzury. \n\nCena jest taka sama do każdej długości włosa.",
+          "warianty": [
+            {
+              "nazwa": null,
+              "cena": 300,
+              "cenaPromo": null,
+              "najnizszaCena30d": null,
+              "cenaTekst": null,
+              "odCeny": false,
+              "czasMin": 120
+            }
+          ],
+          "zdjecia": [
+            "/cennik/frontblond/2.webp",
+            "/cennik/frontblond/1.webp",
+            "/cennik/frontblond/3.webp",
+            "https://d375139ucebi94.cloudfront.net/region2/pl/285951/service_photos/62a9c66f450a4a03a8ce8dcff40c9bc8.jpeg"
+          ]
+        },
+        {
+          "nazwa": "BALEJAŻ | REFLEKSY | MOCNE  POJAŚNIENIA",
+          "opis": "Wybierz tą usługę jeżeli pragniesz rozjaśnić swoje włosy o minimum 50 % pasemkami,  refleksami itp (babylights/highlights). Technikę ustalamy przed rozpoczęciem koloryzacji. \n\nW cenę wliczona jest również usługa mycia, tonowania i modelowania. \n\n \n\n \n\n**Do koloryzacji powyżej 500 zł strzyżenie jest gratis (opcja dostępna tylko u Agnieszki)&#xA0;**",
+          "warianty": [
+            {
+              "nazwa": "Włosy do łopatek",
+              "cena": 550,
+              "cenaPromo": 495,
+              "najnizszaCena30d": 550,
+              "cenaTekst": null,
+              "odCeny": false,
+              "czasMin": 180
+            },
+            {
+              "nazwa": "Włosy do talii",
+              "cena": 650,
+              "cenaPromo": 585,
+              "najnizszaCena30d": 650,
+              "cenaTekst": null,
+              "odCeny": false,
+              "czasMin": 180
+            },
+            {
+              "nazwa": "Włosy do ramion",
+              "cena": 450,
+              "cenaPromo": 405,
+              "najnizszaCena30d": 450,
+              "cenaTekst": null,
+              "odCeny": false,
+              "czasMin": 180
+            }
+          ],
+          "zdjecia": [
+            "/cennik/balejazniteczkowy/5.webp",
+            "/cennik/balejazniteczkowy/2.webp",
+            "/cennik/balejazniteczkowy/3.webp",
+            "/cennik/balejazniteczkowy/4.webp",
+            "https://d375139ucebi94.cloudfront.net/region2/pl/285951/service_photos/2ea8f5b0ff254a4a8ccd1358b0e9d7a5.jpeg",
+            "https://d375139ucebi94.cloudfront.net/region2/pl/285951/service_photos/0d42e53d4ccc42ceb82463fa3d56659b.jpeg"
+          ]
+        },
+        {
+          "nazwa": "ODROST BLOND | POJAŚNIENIA CAŁOŚCIOWE | GLOBAL",
+          "opis": "Usługa polega na rozjaśnianiu odrostu oraz koloryzacji reszty włosów tonerem. \n\nW cenę wlicza się również mycie oraz modelowanie. \n\n \n\n**Do koloryzacji powyżej 500 zł strzyżenie (opcja dostępna tylko u Agnieszki) w prezencie**",
+          "warianty": [
+            {
+              "nazwa": "Włosy do łopatek",
+              "cena": 550,
+              "cenaPromo": 495,
+              "najnizszaCena30d": 550,
+              "cenaTekst": null,
+              "odCeny": false,
+              "czasMin": 180
+            },
+            {
+              "nazwa": "Włosy do ramion",
+              "cena": 400,
+              "cenaPromo": null,
+              "najnizszaCena30d": null,
+              "cenaTekst": null,
+              "odCeny": false,
+              "czasMin": 180
+            },
+            {
+              "nazwa": "Włosy długie (do talii)",
+              "cena": 600,
+              "cenaPromo": 540,
+              "najnizszaCena30d": 600,
+              "cenaTekst": null,
+              "odCeny": false,
+              "czasMin": 210
+            }
+          ],
+          "zdjecia": [
+            "/cennik/koloryzacjablond/2.webp",
+            "/cennik/koloryzacjablond/1.webp",
+            "https://d375139ucebi94.cloudfront.net/region2/pl/285951/service_photos/4adf02e128c54a4488432eee590b6928.jpeg"
+          ]
+        },
+        {
           "nazwa": "ODROST BEZ ROZJAŚNIANIA",
-          "opis": "Usługa zawiera koloryzację odrostu do 3 cm na ciemny kolor. \nUsługa zawiera położenie farby na odrost + melaksacja po całej długości włosa + modelowanie lub stylizacje. \n\nDo zobaczenia :)",
+          "opis": "Usługa zawiera koloryzację odrostu do 3 cm na jeden kolor.\nUsługa zawiera położenie farby na odrost + melaksacja po całej długości włosa + modelowanie lub stylizacje.",
           "warianty": [
             {
               "nazwa": "STAŁY KLIENT",
@@ -94,118 +194,9 @@
           ]
         },
         {
-          "nazwa": "FRONT BLOND | DELIKATNE POJAŚNIENIA",
-          "opis": "Nowoczesne rozjaśnienie frontów włosów do maksymalnej ilości 10 folii. Istnieje również możliwość rozłożenia pojaśnień, tak aby uzyskać delikatne rozjaśnienie calej fryzury. Cena jest taka sama do każdej długości włosa.",
-          "warianty": [
-            {
-              "nazwa": null,
-              "cena": 400,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
-              "cenaTekst": null,
-              "odCeny": false,
-              "czasMin": 120
-            }
-          ],
-          "zdjecia": [
-            "/cennik/frontblond/2.webp",
-            "/cennik/frontblond/1.webp",
-            "/cennik/frontblond/3.webp",
-            "https://d375139ucebi94.cloudfront.net/region2/pl/285951/service_photos/62a9c66f450a4a03a8ce8dcff40c9bc8.jpeg"
-          ]
-        },
-        {
-          "nazwa": "BALEJAŻ NITECZKOWY | MOCNIEJSZE POJAŚNIENIA",
-          "opis": "Wybierz tą usługę jeżeli pragniesz rozjaśnić swoje włosy metodą całościową , pasemkami lub refleksami. W tą usługę  wlicza się balejaż niteczkowy / refleksy / pojaśnienia min 50 % oraz ODROST , TONOWANIE i MODELOWANIE/LOKI/FALE\n\n\n* Do ceny może zostać doliczone 50-100 zł za gęstość lub dodatkową długość włosa \n\n**Do koloryzacji powyżej 500 zł strzyżenie (opcja dostępna tylko u Agnieszki) oraz ochrona PLEX są dostępnew w prezencie**",
-          "warianty": [
-            {
-              "nazwa": "Włosy do ramion",
-              "cena": 550,
-              "cenaPromo": 495,
-              "najnizszaCena30d": 550,
-              "cenaTekst": null,
-              "odCeny": false,
-              "czasMin": 180
-            },
-            {
-              "nazwa": "Włosy do talii",
-              "cena": 750,
-              "cenaPromo": 675,
-              "najnizszaCena30d": 750,
-              "cenaTekst": null,
-              "odCeny": false,
-              "czasMin": 180
-            },
-            {
-              "nazwa": "Włosy do łopatek",
-              "cena": 650,
-              "cenaPromo": 585,
-              "najnizszaCena30d": 650,
-              "cenaTekst": null,
-              "odCeny": false,
-              "czasMin": 180
-            }
-          ],
-          "zdjecia": [
-            "/cennik/balejazniteczkowy/5.webp",
-            "/cennik/balejazniteczkowy/2.webp",
-            "/cennik/balejazniteczkowy/3.webp",
-            "/cennik/balejazniteczkowy/4.webp",
-            "https://d375139ucebi94.cloudfront.net/region2/pl/285951/service_photos/2ea8f5b0ff254a4a8ccd1358b0e9d7a5.jpeg",
-            "https://d375139ucebi94.cloudfront.net/region2/pl/285951/service_photos/0d42e53d4ccc42ceb82463fa3d56659b.jpeg"
-          ]
-        },
-        {
-          "nazwa": "ODROST BLOND | BLOND GLOBALNY",
-          "opis": "Usługa polega na dekoloryzacji odrostu oraz tonowaniu reszty włosa. Jeżeli chcesz zrobić również refleksy lub pojaśnienia - wybierz usługę POJAŚNIENIA. \n \n\n* Do ceny może zostać doliczone 50-100 zł za gęstość lub dodatkową długość włosa \n\n**Do koloryzacji powyżej 500 zł strzyżenie (opcja dostępna tylko u Agnieszki) oraz ochrona PLEX są dostępnew w prezencie**",
-          "warianty": [
-            {
-              "nazwa": "Włosy do ramion",
-              "cena": 450,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
-              "cenaTekst": null,
-              "odCeny": false,
-              "czasMin": 180
-            },
-            {
-              "nazwa": "Włosy do łopatek",
-              "cena": 590,
-              "cenaPromo": 531,
-              "najnizszaCena30d": 590,
-              "cenaTekst": null,
-              "odCeny": false,
-              "czasMin": 180
-            },
-            {
-              "nazwa": "Włosy długie (do talii)",
-              "cena": 650,
-              "cenaPromo": 585,
-              "najnizszaCena30d": 650,
-              "cenaTekst": null,
-              "odCeny": false,
-              "czasMin": 210
-            }
-          ],
-          "zdjecia": [
-            "/cennik/koloryzacjablond/2.webp",
-            "/cennik/koloryzacjablond/1.webp",
-            "https://d375139ucebi94.cloudfront.net/region2/pl/285951/service_photos/4adf02e128c54a4488432eee590b6928.jpeg"
-          ]
-        },
-        {
           "nazwa": "KOLORYZACJA JEDNOTONOWA",
-          "opis": "Koloryzacja jednotonowa to pokrycie całych włosów farbą permanentną - jednym odcieniem farby po całej długości. \n\n*   Do ceny może zostać doliczone 50-100 zł za gęstość lub dodatkową długość włosa\n\n**Do koloryzacji powyżej 500 zł strzyżenie (opcja dostępna tylko u Agnieszki) oraz ochrona PLEX są dostępnew w prezencie**",
+          "opis": "Koloryzacja jednotonowa to pokrycie całych włosów farbą permanentną - jednym odcieniem farby po całej długości.",
           "warianty": [
-            {
-              "nazwa": "Włosy do talii",
-              "cena": 490,
-              "cenaPromo": 441,
-              "najnizszaCena30d": 490,
-              "cenaTekst": null,
-              "odCeny": false,
-              "czasMin": 120
-            },
             {
               "nazwa": "Włosy do ramion",
               "cena": 290,
@@ -217,9 +208,18 @@
             },
             {
               "nazwa": "Włosy do łopatek",
-              "cena": 390,
+              "cena": 340,
               "cenaPromo": null,
               "najnizszaCena30d": null,
+              "cenaTekst": null,
+              "odCeny": false,
+              "czasMin": 120
+            },
+            {
+              "nazwa": "Włosy do talii",
+              "cena": 399,
+              "cenaPromo": 359.1,
+              "najnizszaCena30d": 399,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 120
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "nazwa": "KOLORYZACJA WIELOTONOWA",
-          "opis": "**Koloryzacja wielotonowa** jest to technika koloryzacji (inaczej również koloryzacja 3D), w której stosuje się co najmniej dwa kolory bazowe. Dzięki tej koloryzacji kolor jest głębszy, bardziej naturalny i nie jest \"płaski\".  W tej usłudze wliczamy rówież farbowanie odrostu na inny kolor niż reszta włosów po długości. \n\n*   Do ceny może zostać doliczone 50-100 zł za gęstość lub dodatkową długość włosa\n\n**Do koloryzacji powyżej 500 zł strzyżenie (opcja dostępna tylko u Agnieszki) oraz ochrona PLEX są dostępnew w prezencie**",
+          "nazwa": "KOLORYZACJA WIELOTONOWA | OMBRE | SOMBRE",
+          "opis": "**Koloryzacja wielotonowa** jest to technika koloryzacji (inaczej również koloryzacja 3D), w której stosuje się co najmniej dwa kolory bazowe. Dzięki tej koloryzacji kolor jest głębszy, bardziej naturalny i nie jest \"płaski\".  W tej usłudze wliczamy rówież farbowanie odrostu na inny kolor niż reszta włosów po długości. \n\n \n\n**Do koloryzacji powyżej 500 zł strzyżenie (opcja dostępna tylko u Agnieszki) w w prezencie**",
           "warianty": [
             {
               "nazwa": "Włosy do łopatek",
@@ -267,23 +267,23 @@
           ]
         },
         {
-          "nazwa": "KOLORYZACJE INDYWIDUALNE",
-          "opis": "Najbardziej nowoczesne techniki koloryzacji dopasowane indywidualnie do Twojego stylu, urody oraz możliwości na włosach. \nJeżeli chcesz efekt z mniejszą ilością pojaśnień (<70%) typu babylights - wybierz usługę: BALEJAŻ NITECZKOWY | MOCNIEJSZE POJAŚNIENIA. \n\nW cenę koloryzacji wchodzi również - OCHRONA PLEX , AMPUŁKA REGENERACYJNA oraz STRZYZENIE I STYLIZACJA.",
+          "nazwa": "AIR TOUCH | AIR TOUCH + BABYLIGHTS",
+          "opis": "Najbardziej nowoczesna technika koloryzacji dopasowana indywidualnie do Twojego stylu, urody oraz możliwości na włosach. Koloryzacja ,która dzięki płynnemu przejściu między kolorami może być powtarzana tylko raz na pół roku.\n\nMiękki, gładki kolor i nowoczesny styl - tym właśnie jest air touch. \n\nDodatkowo, dzięki tej technice jesteśmy w stanie naprawić plamy i nieudane poprzednie koloryzacje oraz uzyskać spektakularny efekt mocnego pojaśnienia bez widocznych pasm. \n\n \n\n**Do tej koloryzacji strzyżenie, ochrona PLEX zabezpieczająca włosy oraz ampułka regenerująca są zawsze w prezencie.&#xA0;**&#xA;",
           "warianty": [
             {
               "nazwa": "Włosy do ramion",
-              "cena": 699,
-              "cenaPromo": 629.1,
-              "najnizszaCena30d": 699,
+              "cena": 650,
+              "cenaPromo": 585,
+              "najnizszaCena30d": 650,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 240
             },
             {
               "nazwa": "Włosy do łopatek",
-              "cena": 950,
-              "cenaPromo": 855,
-              "najnizszaCena30d": 950,
+              "cena": 850,
+              "cenaPromo": 765,
+              "najnizszaCena30d": 850,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 300
@@ -294,19 +294,20 @@
               "cenaPromo": 990,
               "najnizszaCena30d": 1100,
               "cenaTekst": null,
-              "odCeny": true,
+              "odCeny": false,
               "czasMin": 390
             }
           ],
           "zdjecia": [
             "/cennik/airtouch/4.webp",
             "/cennik/airtouch/3.webp",
-            "/cennik/airtouch/1.webp"
+            "/cennik/airtouch/1.webp",
+            "https://d375139ucebi94.cloudfront.net/region2/pl/285951/service_photos/7e72ad9de6594e4a9f09dd40648cdb61.jpeg"
           ]
         },
         {
-          "nazwa": "BEZINWAZYJNA DEKOLORYZACJA",
-          "opis": "Zajmujemy się dekoloryzacją bezinwazyjną przy pomocy zabiegu kwasowego. \nOprócz rozjaśnionych włosów o kilka tonów, zyskujesz również piękne i gładkie włosy na kilka miesięcy ☺️ \n\nZapraszamy",
+          "nazwa": "BEZINWAZYJNA DEKOLORYZACJA | ZEJŚCIE Z CZARNEGO",
+          "opis": "Wybierz tą usługę jeżeli chcesz pozbyć się najmocniejszych i najciemniejszych odcieni na swoich włosach.\nOprócz rozjaśnionych włosów o kilka tonów, zyskujesz również piękne i gładkie włosy na kilka miesięcy.",
           "warianty": [
             {
               "nazwa": "Włosy do ramion",
@@ -391,8 +392,8 @@
           "opis": "Idealny zabieg, gdy Twoje włosy potrzebują  REGENERACJI, ale są jeszcze za słabe na mocniejsze zabiegi na gorąco ✨\n\nREKONSTRUKCJA  Premium - Rekonstrukcja w 2 krokach.\n\nTo nie jest keratyna. To nie jest prostowanie. To jest prawdziwa odbudowa włosa od środka.\n\nCo robią te 2 kroki?\n\nSTEP 1 - ANTI-POROSIDADE\nWchodzi głęboko we włos, uzupełnia ubytki, odbudowuje masę włosową i zamyka porowatość. To jest ten moment, kiedy włos przestaje być jak \"guma\" i \"siano\".\n\nSTEP 2 - SELAMENTO DE CUTÍCULAS\nDomyka łuskę, wygładza, daje błysk i chroni włos przed dalszym niszczeniem. Włos staje się miękki, mocny i w końcu się nie puszy.\n\nDla kogo jest ta regeneracja?\n\n✔️ Masz włosy zniszczone po rozjaśnianiu I farbowaniu lub innych zabiegach chemicznych \n✔️ Włosy Ci się łamią, są suche, matowe, szorstkie w dotyku\n✔️ Boisz się lub nie chcesz zabiegów z prostownicą \n✔️ Czujesz, że żadna maska z drogerii już nie działa\n\nJak wygląda zabieg?\nBez prostownicy. Bez wysokiej temperatury. Bez prostowania.\nTylko 2 kroki, 35-40 minut i włosy, które w końcu wyglądają jak zdrowe.\n\nEfekt zobaczysz od razu po pierwszym zabiegu - włosy miękkie, błyszczące, łatwiejsze do rozczesania, mniej się łamią, a przy  serii już  tylko 2-3 zabiegów - włosy wracają do życia na serio ✨",
           "warianty": [
             {
-              "nazwa": "Włosy do ramion",
-              "cena": 200,
+              "nazwa": "Włosy do łopatek",
+              "cena": 250,
               "cenaPromo": null,
               "najnizszaCena30d": null,
               "cenaTekst": null,
@@ -400,8 +401,8 @@
               "czasMin": 60
             },
             {
-              "nazwa": "Włosy do łopatek",
-              "cena": 250,
+              "nazwa": "Włosy do ramion",
+              "cena": 200,
               "cenaPromo": null,
               "najnizszaCena30d": null,
               "cenaTekst": null,
@@ -436,8 +437,8 @@
               "czasMin": 120
             },
             {
-              "nazwa": "Włosy do łopatek",
-              "cena": 250,
+              "nazwa": "Włosy do talii",
+              "cena": 300,
               "cenaPromo": null,
               "najnizszaCena30d": null,
               "cenaTekst": null,
@@ -445,8 +446,8 @@
               "czasMin": 150
             },
             {
-              "nazwa": "Włosy do talii",
-              "cena": 300,
+              "nazwa": "Włosy do łopatek",
+              "cena": 250,
               "cenaPromo": null,
               "najnizszaCena30d": null,
               "cenaTekst": null,
@@ -653,8 +654,8 @@
               "czasMin": 180
             },
             {
-              "nazwa": "Włosy do talii",
-              "cena": 850,
+              "nazwa": "Włosy do łopatek",
+              "cena": 690,
               "cenaPromo": null,
               "najnizszaCena30d": null,
               "cenaTekst": null,
@@ -662,8 +663,8 @@
               "czasMin": 210
             },
             {
-              "nazwa": "Włosy do łopatek",
-              "cena": 690,
+              "nazwa": "Włosy do talii",
+              "cena": 850,
               "cenaPromo": null,
               "najnizszaCena30d": null,
               "cenaTekst": null,
@@ -970,19 +971,19 @@
               "czasMin": 60
             },
             {
-              "nazwa": "MAKIJAŻ  OKOLICZNOŚCIOWY",
-              "cena": 280,
-              "cenaPromo": 252,
-              "najnizszaCena30d": 280,
+              "nazwa": "MAKIJAŻ ŚLUBNY / PRÓBA",
+              "cena": 300,
+              "cenaPromo": 270,
+              "najnizszaCena30d": 300,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 90
             },
             {
-              "nazwa": "MAKIJAŻ ŚLUBNY / PRÓBA",
-              "cena": 300,
-              "cenaPromo": 270,
-              "najnizszaCena30d": 300,
+              "nazwa": "MAKIJAŻ  OKOLICZNOŚCIOWY",
+              "cena": 280,
+              "cenaPromo": 252,
+              "najnizszaCena30d": 280,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 90
@@ -1104,7 +1105,7 @@
           "opis": "Jeżeli nie jesteś przekonana jaki zabieg lub kolor będzie dla Ciebie odpowiedni, zapraszamy na BEZPŁATNĄ I NIEZOBOWIĄZUJĄCĄ konsultację z naszym specjalistą od zabiegów i koloryzacji.",
           "warianty": [
             {
-              "nazwa": "KONSULTACJA (KOLORYZACJA)",
+              "nazwa": "KONSULTACJA (ZABIEG I/LUB KOLORYZACJA)",
               "cena": null,
               "cenaPromo": null,
               "najnizszaCena30d": null,
@@ -1113,7 +1114,7 @@
               "czasMin": 15
             },
             {
-              "nazwa": "KONSULTACJA (ZABIEG I/LUB KOLORYZACJA)",
+              "nazwa": "KONSULTACJA (KOLORYZACJA)",
               "cena": null,
               "cenaPromo": null,
               "najnizszaCena30d": null,
@@ -1128,7 +1129,7 @@
         },
         {
           "nazwa": "TERMIN VIP +50 %",
-          "opis": "Dowolna usługa w dogodnym dla Ciebie terminie - poza godzinami pracy salonu (przed 10:00 i po 20:00 od pon do pt oraz w weekendy i święta) \n\nNapisz do nas jeżeli chcesz zarezerwować taką usługę - 508125292 lub @zdrowaodbudowawlosa fb: ZDROWAODBUDOWA \n\nDo usługi doliczamy + 50 % ceny usługi. \n\n\nZapraszamy :)",
+          "opis": "Dowolna usługa w dogodnym dla Ciebie terminie - poza godzinami pracy salonu (przed 10:00 i po 20:00 od pon do pt oraz w weekendy i święta)\n\nNapisz do nas jeżeli chcesz zarezerwować taką usługę - 508125292 lub @zdrowaodbudowawlosa fb: ZDROWAODBUDOWA\n\nDo usługi doliczamy + 50 % ceny usługi.",
           "warianty": [
             {
               "nazwa": null,
