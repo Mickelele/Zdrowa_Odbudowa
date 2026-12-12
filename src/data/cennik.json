@@ -1,5 +1,5 @@
 {
-  "aktualizacja": "2026-12-11T22:32:25+01:00",
+  "aktualizacja": "2026-12-12T21:15:52+01:00",
   "zrodlo": "https://booksy.com/pl-pl/285951_zdrowa-odbudowa_fryzjer_4285_kobylka",
   "kategorie": [
     {
@@ -40,8 +40,8 @@
               "czasMin": 90
             },
             {
-              "nazwa": "Włosy do ramion",
-              "cena": 170,
+              "nazwa": "Włosy do łopatek",
+              "cena": 250,
               "cenaPromo": null,
               "najnizszaCena30d": null,
               "cenaTekst": null,
@@ -49,8 +49,8 @@
               "czasMin": 90
             },
             {
-              "nazwa": "Włosy do łopatek",
-              "cena": 250,
+              "nazwa": "Włosy do ramion",
+              "cena": 170,
               "cenaPromo": null,
               "najnizszaCena30d": null,
               "cenaTekst": null,
@@ -198,15 +198,6 @@
           "opis": "Koloryzacja jednotonowa to pokrycie całych włosów farbą permanentną - jednym odcieniem farby po całej długości.",
           "warianty": [
             {
-              "nazwa": "Włosy do ramion",
-              "cena": 290,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
-              "cenaTekst": null,
-              "odCeny": false,
-              "czasMin": 120
-            },
-            {
               "nazwa": "Włosy do łopatek",
               "cena": 340,
               "cenaPromo": null,
@@ -223,6 +214,15 @@
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 120
+            },
+            {
+              "nazwa": "Włosy do ramion",
+              "cena": 290,
+              "cenaPromo": null,
+              "najnizszaCena30d": null,
+              "cenaTekst": null,
+              "odCeny": false,
+              "czasMin": 120
             }
           ],
           "zdjecia": [
@@ -233,15 +233,6 @@
           "nazwa": "KOLORYZACJA WIELOTONOWA | OMBRE | SOMBRE",
           "opis": "**Koloryzacja wielotonowa** jest to technika koloryzacji (inaczej również koloryzacja 3D), w której stosuje się co najmniej dwa kolory bazowe. Dzięki tej koloryzacji kolor jest głębszy, bardziej naturalny i nie jest \"płaski\".  W tej usłudze wliczamy rówież farbowanie odrostu na inny kolor niż reszta włosów po długości. \n\n \n\n**Do koloryzacji powyżej 500 zł strzyżenie (opcja dostępna tylko u Agnieszki) w w prezencie**",
           "warianty": [
-            {
-              "nazwa": "Włosy do ramion",
-              "cena": 350,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
-              "cenaTekst": null,
-              "odCeny": false,
-              "czasMin": 120
-            },
             {
               "nazwa": "Włosy do talii",
               "cena": 550,
@@ -259,11 +250,21 @@
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 120
+            },
+            {
+              "nazwa": "Włosy do ramion",
+              "cena": 350,
+              "cenaPromo": null,
+              "najnizszaCena30d": null,
+              "cenaTekst": null,
+              "odCeny": false,
+              "czasMin": 120
             }
           ],
           "zdjecia": [
             "/cennik/koloryzacjawielotonowa/2.webp",
-            "/cennik/koloryzacjawielotonowa/1.webp"
+            "/cennik/koloryzacjawielotonowa/1.webp",
+            "https://d375139ucebi94.cloudfront.net/region2/pl/285951/service_photos/766d935d48104a55b5793dd9e343a161.jpeg"
           ]
         },
         {
@@ -437,8 +438,8 @@
               "czasMin": 120
             },
             {
-              "nazwa": "Włosy do łopatek",
-              "cena": 250,
+              "nazwa": "Włosy do talii",
+              "cena": 300,
               "cenaPromo": null,
               "najnizszaCena30d": null,
               "cenaTekst": null,
@@ -446,8 +447,8 @@
               "czasMin": 150
             },
             {
-              "nazwa": "Włosy do talii",
-              "cena": 300,
+              "nazwa": "Włosy do łopatek",
+              "cena": 250,
               "cenaPromo": null,
               "najnizszaCena30d": null,
               "cenaTekst": null,
@@ -903,7 +904,10 @@
             "/cennik/makijazfryzura/14.webp",
             "/cennik/makijazfryzura/13.webp",
             "https://d375139ucebi94.cloudfront.net/region2/pl/285951/service_photos/18aa0593576d464592fe3835235f86e8.jpeg",
-            "https://d375139ucebi94.cloudfront.net/region2/pl/285951/service_photos/c1428405af7343098400f166a9586ac3.jpeg"
+            "https://d375139ucebi94.cloudfront.net/region2/pl/285951/service_photos/c1428405af7343098400f166a9586ac3.jpeg",
+            "https://d375139ucebi94.cloudfront.net/region2/pl/285951/service_photos/39cfb49c3efe42a98dce5f05ac27e1ec.jpeg",
+            "https://d375139ucebi94.cloudfront.net/region2/pl/285951/service_photos/6f6790a713674ac7834368f0d24ce6b5.jpeg",
+            "https://d375139ucebi94.cloudfront.net/region2/pl/285951/service_photos/19277968befe4b058bdb9f9eafe1673b.jpeg"
           ]
         },
         {
@@ -923,7 +927,8 @@
           "zdjecia": [
             "/cennik/fryzuraokolicznosciowabasic/1.webp",
             "/cennik/fryzuraokolicznosciowabasic/2.webp",
-            "/cennik/fryzuraokolicznosciowabasic/3.webp"
+            "/cennik/fryzuraokolicznosciowabasic/3.webp",
+            "https://d375139ucebi94.cloudfront.net/region2/pl/285951/service_photos/c99b769de83344dd85d7bcbb0cfb6470.jpeg"
           ]
         },
         {
@@ -954,7 +959,8 @@
             "https://d375139ucebi94.cloudfront.net/region2/pl/285951/service_photos/3a4955be505d49aba0f7f00edff591c8.jpeg",
             "https://d375139ucebi94.cloudfront.net/region2/pl/285951/service_photos/67cbdf0df6224bd191e8da3ad61f84f4.jpeg",
             "https://d375139ucebi94.cloudfront.net/region2/pl/285951/service_photos/f11eae0f8bc04cfbb8ce9423332e5983.jpeg",
-            "https://d375139ucebi94.cloudfront.net/region2/pl/285951/service_photos/bcd49cfefc3040b3a931ede0ad569e59.jpeg"
+            "https://d375139ucebi94.cloudfront.net/region2/pl/285951/service_photos/bcd49cfefc3040b3a931ede0ad569e59.jpeg",
+            "https://d375139ucebi94.cloudfront.net/region2/pl/285951/service_photos/d9c1987b8d294e2280694b247f6fb513.jpeg"
           ]
         },
         {
@@ -1002,7 +1008,9 @@
             "/cennik/makijazokolicznosciowy/6.webp",
             "/cennik/makijazokolicznosciowy/9.webp",
             "https://d375139ucebi94.cloudfront.net/region2/pl/285951/service_photos/12b60edda0734b22872b2f5403c20f4f.jpeg",
-            "https://d375139ucebi94.cloudfront.net/region2/pl/285951/service_photos/df6ca94931ec487f928c52d51bb177f5.jpeg"
+            "https://d375139ucebi94.cloudfront.net/region2/pl/285951/service_photos/df6ca94931ec487f928c52d51bb177f5.jpeg",
+            "https://d375139ucebi94.cloudfront.net/region2/pl/285951/service_photos/e00ca7b4938948e1b521ebc4076e9630.jpeg",
+            "https://d375139ucebi94.cloudfront.net/region2/pl/285951/service_photos/63f0bc1bb5cd47ea95f02d32c784db37.jpeg"
           ]
         },
         {
@@ -1033,7 +1041,8 @@
             "/cennik/fryzuraprobna/5.webp",
             "/cennik/fryzuraprobna/3.webp",
             "/cennik/fryzuraprobna/8.webp",
-            "/cennik/fryzuraprobna/14.webp"
+            "/cennik/fryzuraprobna/14.webp",
+            "https://d375139ucebi94.cloudfront.net/region2/pl/285951/service_photos/a8c83fe5b62b40b99bd60cf9fd8be93e.jpeg"
           ]
         },
         {
@@ -1105,7 +1114,7 @@
           "opis": "Jeżeli nie jesteś przekonana jaki zabieg lub kolor będzie dla Ciebie odpowiedni, zapraszamy na BEZPŁATNĄ I NIEZOBOWIĄZUJĄCĄ konsultację z naszym specjalistą od zabiegów i koloryzacji.",
           "warianty": [
             {
-              "nazwa": "KONSULTACJA (KOLORYZACJA)",
+              "nazwa": "KONSULTACJA (ZABIEG I/LUB KOLORYZACJA)",
               "cena": null,
               "cenaPromo": null,
               "najnizszaCena30d": null,
@@ -1114,7 +1123,7 @@
               "czasMin": 15
             },
             {
-              "nazwa": "KONSULTACJA (ZABIEG I/LUB KOLORYZACJA)",
+              "nazwa": "KONSULTACJA (KOLORYZACJA)",
               "cena": null,
               "cenaPromo": null,
               "najnizszaCena30d": null,
