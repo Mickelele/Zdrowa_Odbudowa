@@ -1,5 +1,5 @@
 {
-  "aktualizacja": "2026-12-14T22:48:35+01:00",
+  "aktualizacja": "2026-12-16T01:49:34+01:00",
   "zrodlo": "https://booksy.com/pl-pl/285951_zdrowa-odbudowa_fryzjer_4285_kobylka",
   "kategorie": [
     {
@@ -89,6 +89,15 @@
           "opis": "Wybierz tą usługę jeżeli pragniesz rozjaśnić swoje włosy o minimum 50 % pasemkami,  refleksami itp (babylights/highlights). Technikę ustalamy przed rozpoczęciem koloryzacji. \n\nW cenę wliczona jest również usługa mycia, tonowania i modelowania. \n\n \n\n \n\n**Do koloryzacji powyżej 500 zł strzyżenie jest gratis (opcja dostępna tylko u Agnieszki)&#xA0;**",
           "warianty": [
             {
+              "nazwa": "Włosy do talii",
+              "cena": 650,
+              "cenaPromo": 585,
+              "najnizszaCena30d": 650,
+              "cenaTekst": null,
+              "odCeny": false,
+              "czasMin": 180
+            },
+            {
               "nazwa": "Włosy do ramion",
               "cena": 450,
               "cenaPromo": 405,
@@ -102,15 +111,6 @@
               "cena": 550,
               "cenaPromo": 495,
               "najnizszaCena30d": 550,
-              "cenaTekst": null,
-              "odCeny": false,
-              "czasMin": 180
-            },
-            {
-              "nazwa": "Włosy do talii",
-              "cena": 650,
-              "cenaPromo": 585,
-              "najnizszaCena30d": 650,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 180
@@ -168,8 +168,8 @@
           "opis": "Usługa zawiera koloryzację odrostu do 3 cm na jeden kolor.\nUsługa zawiera położenie farby na odrost + melaksacja po całej długości włosa + modelowanie lub stylizacje.",
           "warianty": [
             {
-              "nazwa": "STAŁY KLIENT",
-              "cena": 250,
+              "nazwa": "PIERWSZA WIZYTA",
+              "cena": 350,
               "cenaPromo": null,
               "najnizszaCena30d": null,
               "cenaTekst": null,
@@ -177,8 +177,8 @@
               "czasMin": 120
             },
             {
-              "nazwa": "PIERWSZA WIZYTA",
-              "cena": 350,
+              "nazwa": "STAŁY KLIENT",
+              "cena": 250,
               "cenaPromo": null,
               "najnizszaCena30d": null,
               "cenaTekst": null,
@@ -198,19 +198,19 @@
           "opis": "Koloryzacja jednotonowa to pokrycie całych włosów farbą permanentną - jednym odcieniem farby po całej długości.",
           "warianty": [
             {
-              "nazwa": "Włosy do łopatek",
-              "cena": 340,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
+              "nazwa": "Włosy do talii",
+              "cena": 399,
+              "cenaPromo": 359.1,
+              "najnizszaCena30d": 399,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 120
             },
             {
-              "nazwa": "Włosy do talii",
-              "cena": 399,
-              "cenaPromo": 359.1,
-              "najnizszaCena30d": 399,
+              "nazwa": "Włosy do łopatek",
+              "cena": 340,
+              "cenaPromo": null,
+              "najnizszaCena30d": null,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 120
@@ -243,8 +243,8 @@
               "czasMin": 120
             },
             {
-              "nazwa": "Włosy do łopatek",
-              "cena": 450,
+              "nazwa": "Włosy do ramion",
+              "cena": 350,
               "cenaPromo": null,
               "najnizszaCena30d": null,
               "cenaTekst": null,
@@ -252,8 +252,8 @@
               "czasMin": 120
             },
             {
-              "nazwa": "Włosy do ramion",
-              "cena": 350,
+              "nazwa": "Włosy do łopatek",
+              "cena": 450,
               "cenaPromo": null,
               "najnizszaCena30d": null,
               "cenaTekst": null,
@@ -607,8 +607,8 @@
               "czasMin": 180
             },
             {
-              "nazwa": "Włosy do łopatek",
-              "cena": 600,
+              "nazwa": "Włosy do talii",
+              "cena": 750,
               "cenaPromo": null,
               "najnizszaCena30d": null,
               "cenaTekst": null,
@@ -616,8 +616,8 @@
               "czasMin": 210
             },
             {
-              "nazwa": "Włosy do talii",
-              "cena": 750,
+              "nazwa": "Włosy do łopatek",
+              "cena": 600,
               "cenaPromo": null,
               "najnizszaCena30d": null,
               "cenaTekst": null,
@@ -1066,12 +1066,12 @@
             "/cennik/fryzuraslubnadojazd/2.webp",
             "/cennik/fryzuraslubnadojazd/3.webp",
             "/cennik/fryzuraslubnadojazd/8.webp",
-            "/cennik/fryzuraslubnadojazd/9.webp",
             "/cennik/fryzuraslubnadojazd/7.webp",
+            "/cennik/fryzuraslubnadojazd/9.webp",
             "/cennik/fryzuraslubnadojazd/6.webp",
             "/cennik/fryzuraslubnadojazd/11.webp",
-            "/cennik/fryzuraslubnadojazd/5.webp",
             "/cennik/fryzuraslubnadojazd/10.webp",
+            "/cennik/fryzuraslubnadojazd/5.webp",
             "/cennik/fryzuraslubnadojazd/15.webp",
             "/cennik/fryzuraslubnadojazd/14.webp",
             "/cennik/fryzuraslubnadojazd/4.webp",
