@@ -1,5 +1,5 @@
 {
-  "aktualizacja": "2026-12-17T12:19:33+01:00",
+  "aktualizacja": "2026-12-18T11:51:48+01:00",
   "zrodlo": "https://booksy.com/pl-pl/285951_zdrowa-odbudowa_fryzjer_4285_kobylka",
   "kategorie": [
     {
@@ -40,8 +40,8 @@
               "czasMin": 90
             },
             {
-              "nazwa": "Włosy do ramion",
-              "cena": 170,
+              "nazwa": "Włosy do talii",
+              "cena": 350,
               "cenaPromo": null,
               "najnizszaCena30d": null,
               "cenaTekst": null,
@@ -49,8 +49,8 @@
               "czasMin": 90
             },
             {
-              "nazwa": "Włosy do talii",
-              "cena": 350,
+              "nazwa": "Włosy do ramion",
+              "cena": 170,
               "cenaPromo": null,
               "najnizszaCena30d": null,
               "cenaTekst": null,
@@ -69,7 +69,7 @@
           "warianty": [
             {
               "nazwa": null,
-              "cena": 300,
+              "cena": 400,
               "cenaPromo": null,
               "najnizszaCena30d": null,
               "cenaTekst": null,
@@ -89,15 +89,6 @@
           "opis": "Wybierz tą usługę jeżeli pragniesz rozjaśnić swoje włosy o minimum 50 % pasemkami,  refleksami itp (babylights/highlights). Technikę ustalamy przed rozpoczęciem koloryzacji. \n\nW cenę wliczona jest również usługa mycia, tonowania i modelowania. \n\n \n\n \n\n**Do koloryzacji powyżej 500 zł strzyżenie jest gratis (opcja dostępna tylko u Agnieszki)&#xA0;**",
           "warianty": [
             {
-              "nazwa": "Włosy do łopatek",
-              "cena": 550,
-              "cenaPromo": 495,
-              "najnizszaCena30d": 550,
-              "cenaTekst": null,
-              "odCeny": false,
-              "czasMin": 180
-            },
-            {
               "nazwa": "Włosy do ramion",
               "cena": 450,
               "cenaPromo": 405,
@@ -111,6 +102,15 @@
               "cena": 650,
               "cenaPromo": 585,
               "najnizszaCena30d": 650,
+              "cenaTekst": null,
+              "odCeny": false,
+              "czasMin": 180
+            },
+            {
+              "nazwa": "Włosy do łopatek",
+              "cena": 550,
+              "cenaPromo": 495,
+              "najnizszaCena30d": 550,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 180
@@ -168,8 +168,8 @@
           "opis": "Usługa zawiera koloryzację odrostu do 3 cm na jeden kolor.\nUsługa zawiera położenie farby na odrost + melaksacja po całej długości włosa + modelowanie lub stylizacje.",
           "warianty": [
             {
-              "nazwa": "STAŁY KLIENT",
-              "cena": 250,
+              "nazwa": "PIERWSZA WIZYTA",
+              "cena": 350,
               "cenaPromo": null,
               "najnizszaCena30d": null,
               "cenaTekst": null,
@@ -177,8 +177,8 @@
               "czasMin": 120
             },
             {
-              "nazwa": "PIERWSZA WIZYTA",
-              "cena": 350,
+              "nazwa": "STAŁY KLIENT",
+              "cena": 250,
               "cenaPromo": null,
               "najnizszaCena30d": null,
               "cenaTekst": null,
@@ -198,10 +198,10 @@
           "opis": "Koloryzacja jednotonowa to pokrycie całych włosów farbą permanentną - jednym odcieniem farby po całej długości.",
           "warianty": [
             {
-              "nazwa": "Włosy do talii",
-              "cena": 399,
-              "cenaPromo": 359.1,
-              "najnizszaCena30d": 399,
+              "nazwa": "Włosy do ramion",
+              "cena": 290,
+              "cenaPromo": null,
+              "najnizszaCena30d": null,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 120
@@ -216,10 +216,10 @@
               "czasMin": 120
             },
             {
-              "nazwa": "Włosy do ramion",
-              "cena": 290,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
+              "nazwa": "Włosy do talii",
+              "cena": 399,
+              "cenaPromo": 359.1,
+              "najnizszaCena30d": 399,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 120
@@ -234,6 +234,15 @@
           "opis": "**Koloryzacja wielotonowa** jest to technika koloryzacji (inaczej również koloryzacja 3D), w której stosuje się co najmniej dwa kolory bazowe. Dzięki tej koloryzacji kolor jest głębszy, bardziej naturalny i nie jest \"płaski\".  W tej usłudze wliczamy rówież farbowanie odrostu na inny kolor niż reszta włosów po długości. \n\n \n\n**Do koloryzacji powyżej 500 zł strzyżenie (opcja dostępna tylko u Agnieszki) w w prezencie**",
           "warianty": [
             {
+              "nazwa": "Włosy do łopatek",
+              "cena": 450,
+              "cenaPromo": null,
+              "najnizszaCena30d": null,
+              "cenaTekst": null,
+              "odCeny": false,
+              "czasMin": 120
+            },
+            {
               "nazwa": "Włosy do ramion",
               "cena": 350,
               "cenaPromo": null,
@@ -247,15 +256,6 @@
               "cena": 550,
               "cenaPromo": 495,
               "najnizszaCena30d": 550,
-              "cenaTekst": null,
-              "odCeny": false,
-              "czasMin": 120
-            },
-            {
-              "nazwa": "Włosy do łopatek",
-              "cena": 450,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 120
