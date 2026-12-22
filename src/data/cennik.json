@@ -1,5 +1,5 @@
 {
-  "aktualizacja": "2026-12-20T11:29:21+01:00",
+  "aktualizacja": "2026-12-22T13:16:08+01:00",
   "zrodlo": "https://booksy.com/pl-pl/285951_zdrowa-odbudowa_fryzjer_4285_kobylka",
   "kategorie": [
     {
@@ -27,23 +27,44 @@
           ]
         },
         {
+          "nazwa": "ODROST BEZ ROZJAŚNIANIA",
+          "opis": "Usługa zawiera koloryzację odrostu do 3 cm na jeden kolor.\nUsługa zawiera położenie farby na odrost + melaksacja po całej długości włosa + modelowanie lub stylizacje.",
+          "warianty": [
+            {
+              "nazwa": "PIERWSZA WIZYTA",
+              "cena": 350,
+              "cenaPromo": 315,
+              "najnizszaCena30d": 350,
+              "cenaTekst": null,
+              "odCeny": false,
+              "czasMin": 120
+            },
+            {
+              "nazwa": "STAŁY KLIENT",
+              "cena": 250,
+              "cenaPromo": 225,
+              "najnizszaCena30d": 250,
+              "cenaTekst": null,
+              "odCeny": false,
+              "czasMin": 120
+            }
+          ],
+          "zdjecia": [
+            "/cennik/odrostbezrozjasniania/2.webp",
+            "/cennik/odrostbezrozjasniania/3.webp",
+            "https://d375139ucebi94.cloudfront.net/region2/pl/285951/service_photos/a4d85ea33e0a45dcae4f7b9f3ce80cde.jpeg",
+            "https://d375139ucebi94.cloudfront.net/region2/pl/285951/service_photos/48045334f2d644f4b54c5c27cb3cf7c4.jpeg"
+          ]
+        },
+        {
           "nazwa": "TONOWANIE",
           "opis": "Jeżeli Twój blond nie jest już chłodnym blondem, brąz przechodzi w rudości, a jeszcze nie chcesz ponawiać koloryzacji permanentnej i mieć mocno widocznego odrostu- ta usługa jest dla Ciebie! \n\nUsługa obejmuje tonowanie całej długości włosa, mycie i modelowanie.\n\nEfekt koloryzacji utrzymuje się około trzech miesięcy.\n\nKoloryzacja tonerami pokrywa około 70 % siwych włosów.",
           "warianty": [
             {
-              "nazwa": "Włosy do łopatek",
-              "cena": 250,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
-              "cenaTekst": null,
-              "odCeny": false,
-              "czasMin": 90
-            },
-            {
               "nazwa": "Włosy do ramion",
               "cena": 170,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
+              "cenaPromo": 153,
+              "najnizszaCena30d": 170,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 90
@@ -51,8 +72,17 @@
             {
               "nazwa": "Włosy do talii",
               "cena": 350,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
+              "cenaPromo": 315,
+              "najnizszaCena30d": 350,
+              "cenaTekst": null,
+              "odCeny": false,
+              "czasMin": 90
+            },
+            {
+              "nazwa": "Włosy do łopatek",
+              "cena": 250,
+              "cenaPromo": 225,
+              "najnizszaCena30d": 250,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 90
@@ -70,8 +100,8 @@
             {
               "nazwa": null,
               "cena": 400,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
+              "cenaPromo": 360,
+              "najnizszaCena30d": 300,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 120
@@ -89,19 +119,19 @@
           "opis": "Wybierz tą usługę jeżeli pragniesz rozjaśnić swoje włosy o minimum 50 % pasemkami,  refleksami itp (babylights/highlights). Technikę ustalamy przed rozpoczęciem koloryzacji. \n\nW cenę wliczona jest również usługa mycia, tonowania i modelowania. \n\n \n\n \n\n**Do koloryzacji powyżej 500 zł strzyżenie jest gratis (opcja dostępna tylko u Agnieszki)&#xA0;**",
           "warianty": [
             {
-              "nazwa": "Włosy do łopatek",
-              "cena": 550,
-              "cenaPromo": 495,
-              "najnizszaCena30d": 550,
+              "nazwa": "Włosy do ramion",
+              "cena": 450,
+              "cenaPromo": 405,
+              "najnizszaCena30d": 450,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 180
             },
             {
-              "nazwa": "Włosy do ramion",
-              "cena": 450,
-              "cenaPromo": 405,
-              "najnizszaCena30d": 450,
+              "nazwa": "Włosy do łopatek",
+              "cena": 550,
+              "cenaPromo": 495,
+              "najnizszaCena30d": 550,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 180
@@ -132,8 +162,8 @@
             {
               "nazwa": "Włosy do ramion",
               "cena": 400,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
+              "cenaPromo": 360,
+              "najnizszaCena30d": 400,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 180
@@ -164,44 +194,23 @@
           ]
         },
         {
-          "nazwa": "ODROST BEZ ROZJAŚNIANIA",
-          "opis": "Usługa zawiera koloryzację odrostu do 3 cm na jeden kolor.\nUsługa zawiera położenie farby na odrost + melaksacja po całej długości włosa + modelowanie lub stylizacje.",
-          "warianty": [
-            {
-              "nazwa": "STAŁY KLIENT",
-              "cena": 250,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
-              "cenaTekst": null,
-              "odCeny": false,
-              "czasMin": 120
-            },
-            {
-              "nazwa": "PIERWSZA WIZYTA",
-              "cena": 350,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
-              "cenaTekst": null,
-              "odCeny": false,
-              "czasMin": 120
-            }
-          ],
-          "zdjecia": [
-            "/cennik/odrostbezrozjasniania/2.webp",
-            "/cennik/odrostbezrozjasniania/3.webp",
-            "https://d375139ucebi94.cloudfront.net/region2/pl/285951/service_photos/a4d85ea33e0a45dcae4f7b9f3ce80cde.jpeg",
-            "https://d375139ucebi94.cloudfront.net/region2/pl/285951/service_photos/48045334f2d644f4b54c5c27cb3cf7c4.jpeg"
-          ]
-        },
-        {
           "nazwa": "KOLORYZACJA JEDNOTONOWA",
           "opis": "Koloryzacja jednotonowa to pokrycie całych włosów farbą permanentną - jednym odcieniem farby po całej długości.",
           "warianty": [
             {
               "nazwa": "Włosy do łopatek",
               "cena": 340,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
+              "cenaPromo": 306,
+              "najnizszaCena30d": 340,
+              "cenaTekst": null,
+              "odCeny": false,
+              "czasMin": 120
+            },
+            {
+              "nazwa": "Włosy do ramion",
+              "cena": 290,
+              "cenaPromo": 261,
+              "najnizszaCena30d": 290,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 120
@@ -211,15 +220,6 @@
               "cena": 399,
               "cenaPromo": 359.1,
               "najnizszaCena30d": 399,
-              "cenaTekst": null,
-              "odCeny": false,
-              "czasMin": 120
-            },
-            {
-              "nazwa": "Włosy do ramion",
-              "cena": 290,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 120
@@ -236,8 +236,8 @@
             {
               "nazwa": "Włosy do ramion",
               "cena": 350,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
+              "cenaPromo": 315,
+              "najnizszaCena30d": 350,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 120
@@ -245,8 +245,8 @@
             {
               "nazwa": "Włosy do łopatek",
               "cena": 450,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
+              "cenaPromo": 405,
+              "najnizszaCena30d": 450,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 120
@@ -356,8 +356,8 @@
             {
               "nazwa": null,
               "cena": 150,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
+              "cenaPromo": 135,
+              "najnizszaCena30d": 150,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 60
@@ -376,8 +376,8 @@
             {
               "nazwa": null,
               "cena": 150,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
+              "cenaPromo": 135,
+              "najnizszaCena30d": 150,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 60
@@ -395,8 +395,8 @@
             {
               "nazwa": "Włosy do łopatek",
               "cena": 250,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
+              "cenaPromo": 225,
+              "najnizszaCena30d": 250,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 60
@@ -404,8 +404,8 @@
             {
               "nazwa": "Włosy do ramion",
               "cena": 200,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
+              "cenaPromo": 180,
+              "najnizszaCena30d": 150,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 60
@@ -413,8 +413,8 @@
             {
               "nazwa": "Włosy do talii",
               "cena": 300,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
+              "cenaPromo": 270,
+              "najnizszaCena30d": 300,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 90
@@ -431,8 +431,8 @@
             {
               "nazwa": "Włosy do ramion",
               "cena": 200,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
+              "cenaPromo": 180,
+              "najnizszaCena30d": 200,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 120
@@ -440,8 +440,8 @@
             {
               "nazwa": "Włosy do talii",
               "cena": 300,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
+              "cenaPromo": 270,
+              "najnizszaCena30d": 300,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 150
@@ -449,8 +449,8 @@
             {
               "nazwa": "Włosy do łopatek",
               "cena": 250,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
+              "cenaPromo": 225,
+              "najnizszaCena30d": 250,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 150
@@ -458,8 +458,8 @@
             {
               "nazwa": "Włosy dłuższe",
               "cena": 350,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
+              "cenaPromo": 315,
+              "najnizszaCena30d": 350,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 180
@@ -477,8 +477,8 @@
             {
               "nazwa": "Włosy do ramion",
               "cena": 250,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
+              "cenaPromo": 225,
+              "najnizszaCena30d": 250,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 90
@@ -486,8 +486,8 @@
             {
               "nazwa": "Włosy do łopatek",
               "cena": 299,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
+              "cenaPromo": 269.1,
+              "najnizszaCena30d": 299,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 120
@@ -495,8 +495,8 @@
             {
               "nazwa": "Włosy do talii",
               "cena": 399,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
+              "cenaPromo": 359.1,
+              "najnizszaCena30d": 399,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 150
@@ -563,8 +563,8 @@
             {
               "nazwa": "Włosy do ramion",
               "cena": 450,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
+              "cenaPromo": 405,
+              "najnizszaCena30d": 450,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 150
@@ -572,8 +572,8 @@
             {
               "nazwa": "Włosy do łopatek",
               "cena": 550,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
+              "cenaPromo": 495,
+              "najnizszaCena30d": 550,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 180
@@ -581,8 +581,8 @@
             {
               "nazwa": "Włosy do talii",
               "cena": 650,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
+              "cenaPromo": 585,
+              "najnizszaCena30d": 650,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 200
@@ -600,8 +600,8 @@
             {
               "nazwa": "Włosy do ramion",
               "cena": 500,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
+              "cenaPromo": 450,
+              "najnizszaCena30d": 500,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 180
@@ -609,8 +609,8 @@
             {
               "nazwa": "Włosy do łopatek",
               "cena": 600,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
+              "cenaPromo": 540,
+              "najnizszaCena30d": 600,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 210
@@ -618,8 +618,8 @@
             {
               "nazwa": "Włosy do talii",
               "cena": 750,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
+              "cenaPromo": 675,
+              "najnizszaCena30d": 750,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 210
@@ -627,8 +627,8 @@
             {
               "nazwa": "Włosy dłuższe",
               "cena": 850,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
+              "cenaPromo": 765,
+              "najnizszaCena30d": 850,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 240
@@ -648,8 +648,8 @@
             {
               "nazwa": "Włosy do ramion",
               "cena": 590,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
+              "cenaPromo": 531,
+              "najnizszaCena30d": 590,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 180
@@ -657,8 +657,8 @@
             {
               "nazwa": "Włosy do łopatek",
               "cena": 690,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
+              "cenaPromo": 621,
+              "najnizszaCena30d": 690,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 210
@@ -666,8 +666,8 @@
             {
               "nazwa": "Włosy do talii",
               "cena": 850,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
+              "cenaPromo": 765,
+              "najnizszaCena30d": 850,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 210
@@ -675,8 +675,8 @@
             {
               "nazwa": "Włosy dłuższe",
               "cena": 950,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
+              "cenaPromo": 855,
+              "najnizszaCena30d": 950,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 240
@@ -694,8 +694,8 @@
             {
               "nazwa": "Włosy do ramion",
               "cena": 600,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
+              "cenaPromo": 540,
+              "najnizszaCena30d": 600,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 180
@@ -703,8 +703,8 @@
             {
               "nazwa": "Włosy do łopatek",
               "cena": 750,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
+              "cenaPromo": 675,
+              "najnizszaCena30d": 750,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 210
@@ -712,8 +712,8 @@
             {
               "nazwa": "Włosy do talii",
               "cena": 950,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
+              "cenaPromo": 855,
+              "najnizszaCena30d": 950,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 240
@@ -721,8 +721,8 @@
             {
               "nazwa": "Włosy dłuższe",
               "cena": 1100,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
+              "cenaPromo": 990,
+              "najnizszaCena30d": 1100,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 270
@@ -741,8 +741,8 @@
             {
               "nazwa": "Włosy do ramion",
               "cena": 600,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
+              "cenaPromo": 540,
+              "najnizszaCena30d": 600,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 180
@@ -750,8 +750,8 @@
             {
               "nazwa": "Włosy do łopatek",
               "cena": 750,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
+              "cenaPromo": 675,
+              "najnizszaCena30d": 750,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 200
@@ -759,8 +759,8 @@
             {
               "nazwa": "Włosy do talii i dłuższe",
               "cena": 950,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
+              "cenaPromo": 855,
+              "najnizszaCena30d": 950,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 220
@@ -783,8 +783,8 @@
             {
               "nazwa": "Włosy do ramion",
               "cena": 80,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
+              "cenaPromo": 72,
+              "najnizszaCena30d": 80,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 45
@@ -792,8 +792,8 @@
             {
               "nazwa": "Włosy do łopatek i dłuższe",
               "cena": 100,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
+              "cenaPromo": 90,
+              "najnizszaCena30d": 100,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 50
@@ -805,13 +805,13 @@
         },
         {
           "nazwa": "MYCIE + PODCIĘCIE KOŃCÓWEK + MODELOWANIE",
-          "opis": "Usługa polega na umyciu włosów i podcięciu ich na prosto (same końcówki). \n\nNa koniec włosy suszymy, modelujemy lub stylizujemy .",
+          "opis": "Usługa polega na umyciu włosów i podcięciu ich na prosto (same końcówki maszynką na prosto).",
           "warianty": [
             {
               "nazwa": "Włosy do ramion",
               "cena": 99,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
+              "cenaPromo": 89.1,
+              "najnizszaCena30d": 99,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 40
@@ -819,8 +819,8 @@
             {
               "nazwa": "Włosy do łopatek i dłuższe",
               "cena": 110,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
+              "cenaPromo": 99,
+              "najnizszaCena30d": 110,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 60
@@ -837,8 +837,8 @@
             {
               "nazwa": "Strzyżenie samej grzywki BEZ MYCIA",
               "cena": 40,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
+              "cenaPromo": 36,
+              "najnizszaCena30d": 40,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 15
@@ -846,8 +846,8 @@
             {
               "nazwa": "Włosy do ramion",
               "cena": 100,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
+              "cenaPromo": 90,
+              "najnizszaCena30d": 100,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 40
@@ -855,8 +855,8 @@
             {
               "nazwa": "Włosy do łopatek i dłuższe",
               "cena": 120,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
+              "cenaPromo": 108,
+              "najnizszaCena30d": 120,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 60
@@ -911,14 +911,23 @@
           ]
         },
         {
-          "nazwa": "FRYZURA OKOLICZNOŚCIOWA BASIC",
+          "nazwa": "FRYZURA OKOLICZNOŚCIOWA | FALE | LOKI",
           "opis": "Serdecznie zapraszamy Cię na usługę czesania okazjonalnego. Ta opcja to czesanie prostych fryzur typu PROSTOWANIE, KARBOWANIE, LOKI, FALE. Pamiętaj ,aby umyć głowę dzień wcześniej i nie nakładaj zbyt mocno obciążających masek.\n\n**Istnieje również opcja czesania w pakiecie z makijażem, wybierz wtedy usługę 2W1.**",
           "warianty": [
             {
-              "nazwa": null,
-              "cena": 200,
-              "cenaPromo": 180,
-              "najnizszaCena30d": 200,
+              "nazwa": "Fale lub loki na lakier",
+              "cena": 150,
+              "cenaPromo": null,
+              "najnizszaCena30d": null,
+              "cenaTekst": null,
+              "odCeny": false,
+              "czasMin": 60
+            },
+            {
+              "nazwa": "Prostowanie włosów na lakier i wosk",
+              "cena": 100,
+              "cenaPromo": 90,
+              "najnizszaCena30d": 100,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 60
@@ -978,19 +987,19 @@
               "czasMin": 60
             },
             {
-              "nazwa": "MAKIJAŻ  OKOLICZNOŚCIOWY",
-              "cena": 280,
-              "cenaPromo": 252,
-              "najnizszaCena30d": 280,
+              "nazwa": "MAKIJAŻ ŚLUBNY / PRÓBA",
+              "cena": 300,
+              "cenaPromo": 270,
+              "najnizszaCena30d": 300,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 90
             },
             {
-              "nazwa": "MAKIJAŻ ŚLUBNY / PRÓBA",
-              "cena": 300,
-              "cenaPromo": 270,
-              "najnizszaCena30d": 300,
+              "nazwa": "MAKIJAŻ  OKOLICZNOŚCIOWY",
+              "cena": 280,
+              "cenaPromo": 252,
+              "najnizszaCena30d": 280,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 90
@@ -1117,7 +1126,7 @@
           "opis": "Jeżeli nie jesteś przekonana jaki zabieg lub kolor będzie dla Ciebie odpowiedni, zapraszamy na BEZPŁATNĄ I NIEZOBOWIĄZUJĄCĄ konsultację z naszym specjalistą od zabiegów i koloryzacji.",
           "warianty": [
             {
-              "nazwa": "KONSULTACJA (ZABIEG I/LUB KOLORYZACJA)",
+              "nazwa": "KONSULTACJA (KOLORYZACJA)",
               "cena": null,
               "cenaPromo": null,
               "najnizszaCena30d": null,
@@ -1126,7 +1135,7 @@
               "czasMin": 15
             },
             {
-              "nazwa": "KONSULTACJA (KOLORYZACJA)",
+              "nazwa": "KONSULTACJA (ZABIEG I/LUB KOLORYZACJA)",
               "cena": null,
               "cenaPromo": null,
               "najnizszaCena30d": null,
