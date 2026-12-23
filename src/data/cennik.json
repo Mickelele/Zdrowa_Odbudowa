@@ -1,5 +1,5 @@
 {
-  "aktualizacja": "2026-12-22T13:16:08+01:00",
+  "aktualizacja": "2026-12-23T12:54:46+01:00",
   "zrodlo": "https://booksy.com/pl-pl/285951_zdrowa-odbudowa_fryzjer_4285_kobylka",
   "kategorie": [
     {
@@ -57,7 +57,7 @@
           ]
         },
         {
-          "nazwa": "TONOWANIE",
+          "nazwa": "TYLKO TONOWANIE",
           "opis": "Jeżeli Twój blond nie jest już chłodnym blondem, brąz przechodzi w rudości, a jeszcze nie chcesz ponawiać koloryzacji permanentnej i mieć mocno widocznego odrostu- ta usługa jest dla Ciebie! \n\nUsługa obejmuje tonowanie całej długości włosa, mycie i modelowanie.\n\nEfekt koloryzacji utrzymuje się około trzech miesięcy.\n\nKoloryzacja tonerami pokrywa około 70 % siwych włosów.",
           "warianty": [
             {
@@ -70,19 +70,19 @@
               "czasMin": 90
             },
             {
-              "nazwa": "Włosy do talii",
-              "cena": 350,
-              "cenaPromo": 315,
-              "najnizszaCena30d": 350,
+              "nazwa": "Włosy do łopatek",
+              "cena": 250,
+              "cenaPromo": 225,
+              "najnizszaCena30d": 250,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 90
             },
             {
-              "nazwa": "Włosy do łopatek",
-              "cena": 250,
-              "cenaPromo": 225,
-              "najnizszaCena30d": 250,
+              "nazwa": "Włosy do talii",
+              "cena": 350,
+              "cenaPromo": 315,
+              "najnizszaCena30d": 350,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 90
@@ -128,19 +128,19 @@
               "czasMin": 180
             },
             {
-              "nazwa": "Włosy do łopatek",
-              "cena": 550,
-              "cenaPromo": 495,
-              "najnizszaCena30d": 550,
+              "nazwa": "Włosy do talii",
+              "cena": 650,
+              "cenaPromo": 585,
+              "najnizszaCena30d": 650,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 180
             },
             {
-              "nazwa": "Włosy do talii",
-              "cena": 650,
-              "cenaPromo": 585,
-              "najnizszaCena30d": 650,
+              "nazwa": "Włosy do łopatek",
+              "cena": 550,
+              "cenaPromo": 495,
+              "najnizszaCena30d": 550,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 180
@@ -198,10 +198,10 @@
           "opis": "Koloryzacja jednotonowa to pokrycie całych włosów farbą permanentną - jednym odcieniem farby po całej długości.",
           "warianty": [
             {
-              "nazwa": "Włosy do łopatek",
-              "cena": 340,
-              "cenaPromo": 306,
-              "najnizszaCena30d": 340,
+              "nazwa": "Włosy do talii",
+              "cena": 399,
+              "cenaPromo": 359.1,
+              "najnizszaCena30d": 399,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 120
@@ -216,10 +216,10 @@
               "czasMin": 120
             },
             {
-              "nazwa": "Włosy do talii",
-              "cena": 399,
-              "cenaPromo": 359.1,
-              "najnizszaCena30d": 399,
+              "nazwa": "Włosy do łopatek",
+              "cena": 340,
+              "cenaPromo": 306,
+              "najnizszaCena30d": 340,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 120
@@ -234,19 +234,19 @@
           "opis": "**Koloryzacja wielotonowa** jest to technika koloryzacji (inaczej również koloryzacja 3D), w której stosuje się co najmniej dwa kolory bazowe. Dzięki tej koloryzacji kolor jest głębszy, bardziej naturalny i nie jest \"płaski\".  W tej usłudze wliczamy rówież farbowanie odrostu na inny kolor niż reszta włosów po długości. \n\n \n\n**Do koloryzacji powyżej 500 zł strzyżenie (opcja dostępna tylko u Agnieszki) w w prezencie**",
           "warianty": [
             {
-              "nazwa": "Włosy do ramion",
-              "cena": 350,
-              "cenaPromo": 315,
-              "najnizszaCena30d": 350,
+              "nazwa": "Włosy do łopatek",
+              "cena": 450,
+              "cenaPromo": 405,
+              "najnizszaCena30d": 450,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 120
             },
             {
-              "nazwa": "Włosy do łopatek",
-              "cena": 450,
-              "cenaPromo": 405,
-              "najnizszaCena30d": 450,
+              "nazwa": "Włosy do ramion",
+              "cena": 350,
+              "cenaPromo": 315,
+              "najnizszaCena30d": 350,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 120
@@ -308,7 +308,7 @@
         },
         {
           "nazwa": "BEZINWAZYJNA DEKOLORYZACJA | ZEJŚCIE Z CZARNEGO",
-          "opis": "Wybierz tą usługę jeżeli chcesz pozbyć się najmocniejszych i najciemniejszych odcieni na swoich włosach.\nOprócz rozjaśnionych włosów o kilka tonów, zyskujesz również piękne i gładkie włosy na kilka miesięcy.",
+          "opis": "Wybierz tą usługę jeżeli chcesz pozbyć się najmocniejszych i najciemniejszych odcieni na swoich włosach.",
           "warianty": [
             {
               "nazwa": "Włosy do ramion",
@@ -351,7 +351,7 @@
       "uslugi": [
         {
           "nazwa": "AMPUŁKA REGENERACYJNA❄️",
-          "opis": "Złota ampułka  to ekspresowa kuracja do włosów suchych, matowych i zniszczonych, idealna także po zabiegach chemicznych.\nLekka formuła bogata w składniki aktywne działa bez obciążenia, zapewniając natychmiastowy efekt wygładzenia i połysku.\n\t•\tIntensywne nawilżenie i regeneracja w 1 aplikacji\n\t•\tKwaśne pH zamyka łuski włosa i utrwala kolor – idealna po koloryzacji\n\t•\tDziała antystatycznie – eliminuje puszenie i elektryzowanie\n\t•\tWzmacnia włosy, redukuje łamliwość i chroni przed uszkodzeniami\n\t•\tPrzedłuża efekty prostowania, nanoplastii i botoksów\n\t•\tSzybka, prosta i ekonomiczna aplikacja \n\n\nIdealna dla włosów po dekoloryzacjach i koloryzacjach blond 🌿",
+          "opis": "Złota ampułka  to ekspresowa kuracja do włosów suchych, matowych i zniszczonych, idealna także po zabiegach chemicznych.\nLekka formuła bogata w składniki aktywne działa bez obciążenia, zapewniając natychmiastowy efekt wygładzenia i połysku.\n\t•\tIntensywne nawilżenie i regeneracja w 1 aplikacji\n\t•\tKwaśne pH zamyka łuski włosa i utrwala kolor – idealna po koloryzacji\n\t•\tDziała antystatycznie – eliminuje puszenie i elektryzowanie\n\t•\tWzmacnia włosy, redukuje łamliwość i chroni przed uszkodzeniami\n\t•\tPrzedłuża efekty prostowania, nanoplastii i botoksu\n\t•\tSzybka, prosta i ekonomiczna aplikacja \n\n\nIdealna dla włosów po dekoloryzacjach i koloryzacjach blond 🌿",
           "warianty": [
             {
               "nazwa": null,
@@ -514,37 +514,94 @@
       "nazwa": "TRWAŁA REKONSTRUKCJA WŁOSA 💚",
       "uslugi": [
         {
-          "nazwa": "NIE WIEM JAKI ZABIEG",
-          "opis": "Konsultacja + czas na zabieg. \nJeżeli chcesz poprawić kondycję swoich włosów ,ale nie wiesz jaki zabieg rekonstrukcji  wybrac, ta usługa jest dla Ciebie :) \nJeżeli masz bardzo uwrażliwione włosy lub dłuższe niż do łopatek - poinformuj nas o tym wcześniej (sms|instagram|facebook) \nKoszt usługi ustalamy przed wykonaniem usługi. \nDo zobaczenia !",
+          "nazwa": "ZABIEG REKONSTRUKCJI WŁOSA (3-8 MIESIĘCY)",
+          "opis": "Konsultacja + czas na zabieg \n\n\nTRWAŁA REKONSTRUKCJA WŁOSA - to coś co nas wyróżnia! \nTwoje włosy nie muszą być ścięte. Muszą być odbudowane i to na kilka długich miesięcy ! \n\nMasz włosy, które kruszą się przy czesaniu, puszą się przy każdej wilgoci, są matowe, szorstkie i po rozjaśnianiu wyglądają jak siano? Próbowałaś masek, olejków i odżywek z drogerii i efekt znikał po pierwszym myciu?\n\nTrwała rekonstrukcja to nie jest kolejna odżywka. To profesjonalny zabieg odbudowy struktury włosa od środka.\n\nBoisz się efektu przylizania? U nas  go nie będzie (no chyba ,że chcesz :)\nEfekt końcowy i to co chcesz uzyskać  ustalamy razem na konsultacji przed samym zabiegiem. Chcesz włosy idealnie gładkie i proste? Zrobimy takie. Wolisz zachować naturalną objętość, falę i lekkość? Też możemy. To Ty decydujesz, jak mają wyglądać Twoje włosy po wyjściu z salonu.\n\nDlaczego u nas działa to inaczej?\nPracujemy  na 7 podstawowych zabiegach rekonstrukcji (keratyna,nanoplastia,bioplastia,nanobotoks ,tanina,botoks,kauteryzacja) ,ale nie robimy jednego, gotowego schematu dla wszystkich włosów - tylko dopasowujemy zabieg do Twoich potrzeb. \n\nInaczej odbuduję się włos cienki i łamliwy, inaczej gruby i porowaty po rozjaśnianiu, a inaczej taki, który potrzebuje nawilżenia, a nie obciążenia proteinami. Dzięki temu celujemy w prawdziwy problem, a nie tylko maskujemy go na powierzchni.\n\nPodczas wizyty najpierw diagnozujemy kondycję Twoich włosów, ich porowatość i stopień zniszczenia. Omawiamy efekt, jaki chcesz uzyskać, i dopiero potem dobieramy protokół zabiegu.\n\nEfekt po zabiegu:\n✅włosy wyraźnie mocniejsze i mniej łamliwe\n✅gładkość i blask bez obciążenia i bez efektu przylizania\n✅zachowana naturalna objętość, jeśli tego chcesz\n✅koniec z puszeniem i plątaniem\n✅miękkość, którą czujesz od razu przy dotyku\n✅kolor wygląda świeżej i trzyma się dłużej\n✅łatwiejsze układanie na co dzień\n⚫Istnieją również zabiegi, dzięki którym pozbędziecie się czarnych i ciemnych kolorów z włosów🟤\n\nDla kogo jest ten zabieg?\nDla Ciebie, jeśli masz włosy po rozjaśnianiu, koloryzacji, keratynie, prostowaniu, albo po prostu cienkie, delikatne i zniszczone codzienną stylizacją. To idealny ratunek przed kolejną koloryzacją, przed ślubem i wielkim wyjściem, albo gdy chcesz zapuścić włosy, a końcówki ciągle się łamią.\n\nW cenie wizyty otrzymujesz konsultację, diagnozę włosa, indywidualnie dobrany zabieg  oraz plan pielęgnacji domowej, żeby efekt utrzymał się jak najdłużej.\n\nNie ścinaj. Odbuduj po swojemu.\nUmów się na konsultację i ustalmy razem, jaki efekt będzie najlepszy dla Twoich włosów.\n\n---\n\n🌟Do ceny zabiegu może zostać doliczone 50-100 zł za gęstość \n🌟Od koloryzacji przed i po zabiegu musi minąć minimum 10 dni \n🌟Jeżeli planujesz pełną metamorfozę ZABIEG + KOLOR - najpierw wybierz zabieg :) \n\nDo zobaczenia !",
           "warianty": [
             {
-              "nazwa": null,
+              "nazwa": "Włosy do ramion",
+              "cena": 450,
+              "cenaPromo": null,
+              "najnizszaCena30d": null,
+              "cenaTekst": null,
+              "odCeny": false,
+              "czasMin": 150
+            },
+            {
+              "nazwa": "Włosy do łopatek",
+              "cena": 550,
+              "cenaPromo": null,
+              "najnizszaCena30d": null,
+              "cenaTekst": null,
+              "odCeny": false,
+              "czasMin": 180
+            },
+            {
+              "nazwa": "Włosy do talii",
+              "cena": 650,
+              "cenaPromo": null,
+              "najnizszaCena30d": null,
+              "cenaTekst": null,
+              "odCeny": false,
+              "czasMin": 210
+            },
+            {
+              "nazwa": "Włosy dłuższe",
               "cena": null,
               "cenaPromo": null,
               "najnizszaCena30d": null,
               "cenaTekst": "Zmienna",
               "odCeny": false,
-              "czasMin": 180
+              "czasMin": 240
             }
           ],
           "zdjecia": [
             "/cennik/niewiemjaki/3.webp",
             "/cennik/niewiemjaki/1.webp",
-            "/cennik/niewiemjaki/2.webp"
+            "/cennik/niewiemjaki/2.webp",
+            "https://d375139ucebi94.cloudfront.net/region2/pl/285951/service_photos/565ca657ccd049f0888d656a05852796.jpeg",
+            "https://d375139ucebi94.cloudfront.net/region2/pl/285951/service_photos/f9d76918a06b4855b64499a1e8dd71e6.jpeg",
+            "https://d375139ucebi94.cloudfront.net/region2/pl/285951/service_photos/b54f07bb715a4a6094596486f0643efd.jpeg"
           ]
         },
         {
           "nazwa": "REKONSTRUKCJA WŁOSÓW |TRUDNE PRZYPADKI |HYBRYDY|",
-          "opis": "**KONSULTACJA + CZAS NA WYKONANIE ZABIEGU TRWAŁEJ REKONSTRUKCJI WŁOSA.** \n\nJeżeli Twoje włosy są w złym stanie, ich codzienna pielęgnacja przysparza Ci wiele kłopotów i myślisz o ścięciu - ta usługa jest dla Ciebie. Malwina jest wieloletnim instruktorem oraz specjalistą w dziedzinie trwałej rekonstrukcji włosa. Dobierze - specjalnie dla Twoich włosów -  terapię indywidualną, dzięki której będziesz mogła cieszyć się zadbanymi włosami. Doradzamy i dbamy o włosy długofalowo. Mamy wiele klientek, które dzięki naszej opiece pięknie zapuszczają włosy oraz dochodzą do wymarzonych kolorów bez utraty włosa. Zaufaj doświadczeniu naszej top stylistki - do zobaczenia na fotelu :) \n\n_W PRZYPADKU HYBRYD ZABIEGOWYCH I CIĘŻKICH PRZYAPADKÓW USŁUGĘ WYKONUJE TOP STYLISTA (MALWINA) = CENA USTALONA JEST PO KONSULTACJI PRZED ZABIEGIEM. (600-1100 zł w zależności od długości i gęstości włosa) \n\n**Do wszystkich zabiegów wliczone jest już kosmetyczne podcięcie oraz pielęgnacja W PREZENCIE.**",
+          "opis": "KONSULTACJA + CZAS NA WYKONANIE ZABIEGU TRWAŁEJ REKONSTRUKCJI WŁOSA\n\n\nHYBRYDOWA REKONSTRUKCJA WŁOSA - PRZYPADKI TRUDNE\nDla włosów zniszczonych, gumowatych i mocno kręconych. Gdy zwykły zabieg to za mało❌🌱\n\nTo jest usługa dla Ciebie, jeśli słyszałaś już: \"tych włosów nie da się uratować, trzeba ściąć\". Albo jeśli masz włosy tak mocno kręcone, porowate i puszące się, że żaden zabieg nie dał Ci efektu, jakiego chciałaś.\n\nWłosy po wielokrotnym rozjaśnianiu, spalony blond, kruszenie, gumowatość po zmoczeniu, łamanie się na całej długości, suche i szorstkie loki, które nie chcą się ułożyć. Z takimi włosami pracujemy na co dzień.\n\nNa czym polega zabieg hybrydowy?\nNie robimy jednego zabiegu. Tylko pracujemy  na kilku  zabiegach rekonstrukcji i łączymy je w indywidualne HYBRYDY.\n\nDzięki temu w jednej wizycie możemy jednocześnie odbudować strukturę włosa od środka, uzupełnić ubytki, domknąć łuskę, nawilżyć i zabezpieczyć włos na zewnątrz. Celujemy dokładnie w to, czego Twój włos potrzebuje w danym miejscu, bo inne potrzeby ma odrost, inne środek, a inne zniszczone końce.\n\nEfekt ustalamy indywidualnie. \nNa konsultacji przed zabiegiem omawiamy wszystko: czy chcesz zachować swój naturalny skręt i tylko go ujarzmić, wygładzić i odżywić, czy chcesz mocnego wyprostowania i tafli. Czy chcesz objętość, czy włosy bardziej przylegające.\n\nPrzy mocno kręconych włosach nie obiecujemy cudu prostych włosów bez utraty objętości, jeśli tego nie chcesz. Obiecujemy kontrolę nad puszeniem, miękkość, blask i włosy, które w końcu da się rozczesać i ułożyć.\n\nEfekty po zabiegu hybrydowym:\n❌zatrzymane kruszenie i łamliwość\n✅włosy mocniejsze, bardziej elastyczne, nie gumowate\n✅ujarzmione puszenie nawet przy wilgoci\n✅lok skręcony, ale miękki i błyszczący, albo gładka tafla, zależnie od ustaleń\n✅brak obciążenia i brak przylizania przy nasadzie\n✅kolor i blond wyglądają zdrowiej i czyściej\n✅włosy, które możesz zapuszczać, zamiast ciągle ścinać\n\nDla kogo?\n👉włosy mocno zniszczone po rozjaśnianiu i koloryzacjach\n👉włosy gumowate, ciągnące się, kruszące\n👉włosy mocno kręcone, porowate, puszące się\n👉włosy po nieudanej keratynie, nanoplastii lub trwałej\n👉klientki, które chcą ratować długość za wszelką cenę\n\nWizyta zaczyna się od dokładnej diagnozy i konsultacji. Jeśli uznamy, że włos wymaga najpierw przygotowania albo podcięcia najbardziej zniszczonych końców, powiemy Ci to wprost przed zabiegiem. Bez naciągania i bez obietnic bez pokrycia.\n\nW cenie masz konsultację, diagnozę, indywidualnie stworzoną hybrydę z  oraz plan pielęgnacji domowej i plan dalszej odbudowy.\nEfekty utrzymują się nawet do 12 miesięcy - w zależności od zabiegu i stanu włosów. \n\nMasz trudny przypadek? To właśnie nasza  specjalizacja.\nUmów się i sprawdźmy, co da się uratować.\n\n🌟Od koloryzacji musi upłynąć minimum 10 dni \n🌟Do zabiegu może zostać doliczone 50-100 zł w zależności od jego gęstości",
           "warianty": [
             {
-              "nazwa": null,
+              "nazwa": "Włosy do ramion",
+              "cena": 600,
+              "cenaPromo": null,
+              "najnizszaCena30d": null,
+              "cenaTekst": null,
+              "odCeny": false,
+              "czasMin": 150
+            },
+            {
+              "nazwa": "Włosy do łopatek",
+              "cena": 750,
+              "cenaPromo": null,
+              "najnizszaCena30d": null,
+              "cenaTekst": null,
+              "odCeny": false,
+              "czasMin": 180
+            },
+            {
+              "nazwa": "Włosy do talii",
+              "cena": 950,
+              "cenaPromo": null,
+              "najnizszaCena30d": null,
+              "cenaTekst": null,
+              "odCeny": false,
+              "czasMin": 210
+            },
+            {
+              "nazwa": "Włosy dłuższe",
               "cena": null,
               "cenaPromo": null,
               "najnizszaCena30d": null,
               "cenaTekst": "Zmienna",
               "odCeny": false,
-              "czasMin": 180
+              "czasMin": 240
             }
           ],
           "zdjecia": [
@@ -554,221 +611,6 @@
             "/cennik/rekonstrukcjatrudneprzypadki/3.webp",
             "/cennik/rekonstrukcjatrudneprzypadki/5.webp",
             "/cennik/rekonstrukcjatrudneprzypadki/6.webp"
-          ]
-        },
-        {
-          "nazwa": "BOTOKS ORGANICZNY",
-          "opis": "Btox Organic to zaawansowany, brazylijski zabieg kapilarny (botoks na włosy) stworzony z myślą o głębokiej regeneracji, redukcji objętości oraz eliminacji puszenia się pasm. \nProdukt ten łączy właściwości silnie odżywcze z delikatnym efektem prostującym, bez użycia agresywnych substancji chemicznych. (Bezpieczny dla kobiet w ciazy i karmiących) \nGłówne cechy i działanie: \n>Redukcja objętości i puszenia - Skutecznie dyscyplinuje niesforne pasma i domyka łuski włosa.\n>Głęboka rekonstrukcja - Działa w wewnętrznych i zewnętrznych strukturach włosa, odbudowując uszkodzenia.\n>Intensywne nawilżenie: Bogata formuła z olejkami amazońskimi przywraca pasmom miękkość i elastyczność.\n>Lustrzany blask: Nadaje włosom zdrowy, jedwabisty połysk oraz wygładzenie.\n\nEfekty do około 3 miesięcy.",
-          "warianty": [
-            {
-              "nazwa": "Włosy do ramion",
-              "cena": 450,
-              "cenaPromo": 405,
-              "najnizszaCena30d": 450,
-              "cenaTekst": null,
-              "odCeny": false,
-              "czasMin": 150
-            },
-            {
-              "nazwa": "Włosy do łopatek",
-              "cena": 550,
-              "cenaPromo": 495,
-              "najnizszaCena30d": 550,
-              "cenaTekst": null,
-              "odCeny": false,
-              "czasMin": 180
-            },
-            {
-              "nazwa": "Włosy do talii",
-              "cena": 650,
-              "cenaPromo": 585,
-              "najnizszaCena30d": 650,
-              "cenaTekst": null,
-              "odCeny": false,
-              "czasMin": 200
-            }
-          ],
-          "zdjecia": [
-            "/cennik/botoksorganiczny/1.webp",
-            "/cennik/botoksorganiczny/2.webp"
-          ]
-        },
-        {
-          "nazwa": "NANOBOTOKS - DO 5 MIESIĘCY",
-          "opis": "HIT NASZYCH KLIENTEK 🤩\n\nNanobotoks to zabieg skoncentrowany na uszczelnieniu i nawilżeniu włosów, jednak ma słabsze działanie prostujące niż nanoplastia, dzięki czemu włosy są podatne do codziennej stylizacji. Jego formuła zawiera BioComplex, witaminy B i E, olejek arganowy oraz aż 19 aminokwasów, które dogłębnie odżywiają i nawilżają strukturę włosa. Zabieg ten jest idealny **dla osób z włosami puszącymi się** **i pozbawionymi blasku.** Zapewnia bardzo naturalny efekt wygładzenia i ułatwia codzienną stylizację.Co więcej, nanobotoks posiada niebieski pigment, który tonuje włosy blond. \n\n*   Nanobotoks jest doskonały dla osób m.in. z włosami cienkimi lub klientów z włosami prostymi, ale niesfornymi. Świetnie sprawdza się także przy włosach farbowanych i rozjaśnianych.\n\nZalety Nanobotoksu:\n\n*   Włosy stają się jedwabiście gładkie, zabezpieczone przed puszeniem się oraz są łatwiejsze w stylizacji.\n*   Zawartość olejku arganowego i witamin zapewnia głębokie wielopoziomowe nawilżenie.\n*   Dzięki aminokwasom włosy są bardziej elastyczne, sprężyste i miękkie w dotyku.\n\n**\\- bez formaldehydu, dyskomfortu i pieczenia ,** \n\n**\\- bezpieczny dla kobiet w ciąży bądź karmiących .** \n\nUWAGI:\n\nMożliwa dopłata za włosy gęste **+50 zł** i za bardzo gęste **\\+ 100 zł**\n\n**Do wszystkich zabiegów wliczone jest już kosmetyczne podcięcie oraz pielęgnacja W PREZENCIE.**",
-          "warianty": [
-            {
-              "nazwa": "Włosy do ramion",
-              "cena": 500,
-              "cenaPromo": 450,
-              "najnizszaCena30d": 500,
-              "cenaTekst": null,
-              "odCeny": false,
-              "czasMin": 180
-            },
-            {
-              "nazwa": "Włosy do łopatek",
-              "cena": 600,
-              "cenaPromo": 540,
-              "najnizszaCena30d": 600,
-              "cenaTekst": null,
-              "odCeny": false,
-              "czasMin": 210
-            },
-            {
-              "nazwa": "Włosy do talii",
-              "cena": 750,
-              "cenaPromo": 675,
-              "najnizszaCena30d": 750,
-              "cenaTekst": null,
-              "odCeny": false,
-              "czasMin": 210
-            },
-            {
-              "nazwa": "Włosy dłuższe",
-              "cena": 850,
-              "cenaPromo": 765,
-              "najnizszaCena30d": 850,
-              "cenaTekst": null,
-              "odCeny": false,
-              "czasMin": 240
-            }
-          ],
-          "zdjecia": [
-            "https://d375139ucebi94.cloudfront.net/region2/pl/285951/service_photos/e5f6f5156fe1439e8bb3f7e1a3db837d.jpeg",
-            "/cennik/nanobotoks/1.webp",
-            "/cennik/nanobotoks/2.webp",
-            "/cennik/nanobotoks/4.webp"
-          ]
-        },
-        {
-          "nazwa": "BIOPLASTIA - DO 6 MIESIĘCY",
-          "opis": "Bioplastia to **kuracja przeciw puszeniu** się włosa. Odpowiedni zabieg dla włosów uwrażliwionych, niesfornych, plączących się czy też cienkich. Jeśli twoje włosy są wysokiej porowatości i codzienna pielęgnacja  nie pomaga ich zdyscyplinować , będzie to wybór dla Ciebie. Zabieg zapewnia **uszczelnienie łuski włosa** , dzięki temu jest idealnym zabezpieczeniem przed mechanicznym uszkodzeniom a także optycznie je pogrubia. Zabieg bioplastii to trwałe  pożegnanie z nadmiernych puszkiem  i elektryzowaniem się włosa. Twoje włosy **nie będą już reagować na zmianę warunków atmosferycznych.** Dużym atutem jest zachowanie **naturalnej objętości włosa**  , gdyż zabieg w odpowiednio dobranych parametrach nie powoduje znaczącej utraty objętości. Sprawia, że włosy są odżywione i sypkie.  Jest zalecany również dla włosów falowanych, nie  powoduje też zmiany koloru włosów. \n\nJeżeli chcesz włosy gładkie, ale podatne do układania i stylizacji - ten zabieg będzie idelany. \n\nAtuty zabiegu: \n\n\\-długotrwale przeciwdziała puszeniu  i elektryzowaniu się włosów \n\n\\- nie wysusza końcówek, \n\n\\- trwale nie zmienia formy włosa, włosy dalej są podatne na stylizację, \n\n\\- doskonale uszczelnia łuskę włosa , \n\n\\- nawilża i zmiękcza, \n\n**\\- bez formaldehydu, dyskomfortu i pieczenia ,**\n\n**\\- bezpieczny dla kobiet w ciąży bądź laktacji.**\n\nUWAGI:\n\nMożliwa dopłata za włosy gęste **+50 zł** i za bardzo gęste **\\+ 100 zł**\n\n**Do wszystkich zabiegów wliczone jest już kosmetyczne podcięcie oraz pielęgnacja W PREZENCIE.**",
-          "warianty": [
-            {
-              "nazwa": "Włosy do ramion",
-              "cena": 590,
-              "cenaPromo": 531,
-              "najnizszaCena30d": 590,
-              "cenaTekst": null,
-              "odCeny": false,
-              "czasMin": 180
-            },
-            {
-              "nazwa": "Włosy do łopatek",
-              "cena": 690,
-              "cenaPromo": 621,
-              "najnizszaCena30d": 690,
-              "cenaTekst": null,
-              "odCeny": false,
-              "czasMin": 210
-            },
-            {
-              "nazwa": "Włosy do talii",
-              "cena": 850,
-              "cenaPromo": 765,
-              "najnizszaCena30d": 850,
-              "cenaTekst": null,
-              "odCeny": false,
-              "czasMin": 210
-            },
-            {
-              "nazwa": "Włosy dłuższe",
-              "cena": 950,
-              "cenaPromo": 855,
-              "najnizszaCena30d": 950,
-              "cenaTekst": null,
-              "odCeny": false,
-              "czasMin": 240
-            }
-          ],
-          "zdjecia": [
-            "/cennik/bioplastia/2.webp",
-            "/cennik/bioplastia/1.webp"
-          ]
-        },
-        {
-          "nazwa": "NANOPLASTIA BASIC i DLA BLONDYNEK DO 6 MIESIĘCY",
-          "opis": "Najmocniejszy zabieg  ze specjalnie opatentowaną formułą, wzbogaconą o 19 aminokwasów aktywnych.  Korzyścią zabiegu jest przede wszystkim **trwałe rozprostowanie włosów NAWET  kręconych,** powodując  przy tym jednoczesne uszczelnienie i odbudowę łodygi włosa. \n\nZabieg sprawia, że włosy są nawilżone, sypkie, miękkie, całkowicie proste, nie powodując przy tym ocieplenia ich koloru \n\nW przypadku włosów ciemnych farbowanych możliwa jest zmiana koloru do 2 tonów. Jest to tak zwana **BEZINWAZYJNA DEKOLORYZACJA** od której można zacząć proces schodzenia z czarnych/ciemnych włosów. \n\n**Efektywność zabiegu :** \n\n\\- maksymalny rozprost, \n\n\\- trwałość zabiegu - do 6 miesięcy.\n\n\\- miękkie , sypkie i nawilżone włosy , \n\n\\- całkowita eliminacja puszenia się włosów, \n\n\\- bezpieczny dla kobiet w ciąży i podczas laktacji , \n\n\\- **Zabieg bez łez i dyskomfortu.**\n\nMożliwa dopłata za włosy gęste **+50 zł** i za bardzo gęste **\\+ 100 zł**\n\n**Do wszystkich zabiegów wliczone jest już kosmetyczne podcięcie oraz pielęgnacja W PREZENCIE.**",
-          "warianty": [
-            {
-              "nazwa": "Włosy do ramion",
-              "cena": 600,
-              "cenaPromo": 540,
-              "najnizszaCena30d": 600,
-              "cenaTekst": null,
-              "odCeny": false,
-              "czasMin": 180
-            },
-            {
-              "nazwa": "Włosy do łopatek",
-              "cena": 750,
-              "cenaPromo": 675,
-              "najnizszaCena30d": 750,
-              "cenaTekst": null,
-              "odCeny": false,
-              "czasMin": 210
-            },
-            {
-              "nazwa": "Włosy do talii",
-              "cena": 950,
-              "cenaPromo": 855,
-              "najnizszaCena30d": 950,
-              "cenaTekst": null,
-              "odCeny": false,
-              "czasMin": 240
-            },
-            {
-              "nazwa": "Włosy dłuższe",
-              "cena": 1100,
-              "cenaPromo": 990,
-              "najnizszaCena30d": 1100,
-              "cenaTekst": null,
-              "odCeny": false,
-              "czasMin": 270
-            }
-          ],
-          "zdjecia": [
-            "/cennik/nanoplastia/3.webp",
-            "/cennik/nanoplastia/2.webp",
-            "https://d375139ucebi94.cloudfront.net/region2/pl/285951/service_photos/e5ade975edec4da2bcdf09a1829cadad.jpeg"
-          ]
-        },
-        {
-          "nazwa": "TANINOPLASTIA (VEGAN)",
-          "opis": "Taniny – sekret zabiegu taninoplastii\n\nTym, co wyróżnia taninoplastię na tle innych podobnych zabiegów, jest zawartość tanin w składzie kosmetyku. Taniny (kwas garbnikowy, kwasy roślinne, kwasy organiczne) przynoszą wiele korzyści włosom.\n\nWarto dodać, że taniny są związkami organicznymi wytwarzanymi przez rośliny. Zabieg taninoplastii jest zabiegiem wegańskim.\n\nWpływ tanin na włosy:\n\n-wzmacniają\n-wygładzają\n-nawilżają\n-działają antyoksydacyjnie\n-mają właściwości przeciwbakteryjne\n\nJak to działa?\n\nTaninoplastia jest zabiegiem prostującym włosy, opartym na składnikach roślinnych. Włosy po zabiegu są zdyscyplinowane, nie puszą się. Ponadto są zregenerowane. Jest to alternatywa dla nanoplastii w przypadku ,gdy zależy nam na mocnej regeneracji, bez mocnego rozprostu włosów. \n\nMultitaniny wyrównują łuski włosów i następnie tworzą łańcuch białek wewnątrz włosów, wzmacniają je i dodają sprężystości. Dzięki temu kondycja kosmyków poprawia się na wielu płaszczyznach.\n\n\n-zabieg jest bezpieczny dla kobiet w ciąży i karmiących \n-efekty utrzymują się do 6 miesięcy",
-          "warianty": [
-            {
-              "nazwa": "Włosy do ramion",
-              "cena": 600,
-              "cenaPromo": 540,
-              "najnizszaCena30d": 600,
-              "cenaTekst": null,
-              "odCeny": false,
-              "czasMin": 180
-            },
-            {
-              "nazwa": "Włosy do łopatek",
-              "cena": 750,
-              "cenaPromo": 675,
-              "najnizszaCena30d": 750,
-              "cenaTekst": null,
-              "odCeny": false,
-              "czasMin": 200
-            },
-            {
-              "nazwa": "Włosy do talii i dłuższe",
-              "cena": 950,
-              "cenaPromo": 855,
-              "najnizszaCena30d": 950,
-              "cenaTekst": null,
-              "odCeny": false,
-              "czasMin": 220
-            }
-          ],
-          "zdjecia": [
-            "/cennik/taninoplastiavegan/1.webp",
-            "/cennik/taninoplastiavegan/2.webp"
           ]
         }
       ]
@@ -797,6 +639,15 @@
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 50
+            },
+            {
+              "nazwa": "Włosy do talii i dłuższe",
+              "cena": 150,
+              "cenaPromo": null,
+              "najnizszaCena30d": null,
+              "cenaTekst": null,
+              "odCeny": false,
+              "czasMin": 90
             }
           ],
           "zdjecia": [
@@ -821,6 +672,15 @@
               "cena": 110,
               "cenaPromo": 99,
               "najnizszaCena30d": 110,
+              "cenaTekst": null,
+              "odCeny": false,
+              "czasMin": 60
+            },
+            {
+              "nazwa": "Włosy do talii",
+              "cena": 120,
+              "cenaPromo": null,
+              "najnizszaCena30d": null,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 60
@@ -875,7 +735,7 @@
       "uslugi": [
         {
           "nazwa": "🚀MAKIJAŻ  + FRYZURA 2W1 | 1,5h",
-          "opis": "Zapraszamy na usługę 2W1, która pozwoli zaoszczędzić Ci czas w ważnym dla Ciebie dniu.\n\nMakijaż + Fryzura okolicznościowa (maksymalnie 1,5h🚀) **550** zł \n\nUsługa  usługę wykonujemy w salonie na Załuskiego 73/1 w Kobyłce. Jeżeli masz uwagi co do fryzury i makijażu zachęcamy do wysyłania inspiracji  SMS 508125292.",
+          "opis": "Zapraszamy na usługę 2W1, która pozwoli zaoszczędzić Ci czas w ważnym dla Ciebie dniu.\n\nMakijaż + Fryzura okolicznościowa (maksymalnie 1,5h🚀)\n\nUsługa  usługę wykonujemy w salonie na Załuskiego 73/1 w Kobyłce. Jeżeli masz uwagi co do fryzury i makijażu zachęcamy do wysyłania inspiracji  SMS 508125292.",
           "warianty": [
             {
               "nazwa": null,
@@ -974,7 +834,7 @@
           ]
         },
         {
-          "nazwa": "💄MAKIJAŻ OKOLICZNOŚCIOWY | MAKIJAŻ ŚLUBNY",
+          "nazwa": "💄MAKIJAŻ",
           "opis": "Profesjonalny makijaż okolicznościowy dopasowany do indywidualnych potrzeb i typu urody. W studio Zdrowa Odbudowa można wykonać makijaż dzienny, wieczorowy, a także na specjalne okazje, takie jak śluby i sesje zdjęciowe. Używamy wyłącznie wysokiej jakości kosmetyków i profesjonalnych technik, by podkreślić Twoje naturalne piękno. Na wizytę zapraszamy bez makijażu, a dzień wcześniej warto zadbać o nawilżenie skóry.\n\nJest opcja tańszej usługi makijażu z czesaniem w pakiecie  2w1",
           "warianty": [
             {
@@ -1126,7 +986,7 @@
           "opis": "Jeżeli nie jesteś przekonana jaki zabieg lub kolor będzie dla Ciebie odpowiedni, zapraszamy na BEZPŁATNĄ I NIEZOBOWIĄZUJĄCĄ konsultację z naszym specjalistą od zabiegów i koloryzacji.",
           "warianty": [
             {
-              "nazwa": "KONSULTACJA (KOLORYZACJA)",
+              "nazwa": "KONSULTACJA (ZABIEG I/LUB KOLORYZACJA)",
               "cena": null,
               "cenaPromo": null,
               "najnizszaCena30d": null,
@@ -1135,7 +995,7 @@
               "czasMin": 15
             },
             {
-              "nazwa": "KONSULTACJA (ZABIEG I/LUB KOLORYZACJA)",
+              "nazwa": "KONSULTACJA (KOLORYZACJA)",
               "cena": null,
               "cenaPromo": null,
               "najnizszaCena30d": null,
