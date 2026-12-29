@@ -1,5 +1,5 @@
 {
-  "aktualizacja": "2026-12-28T14:46:21+01:00",
+  "aktualizacja": "2026-12-29T14:11:41+01:00",
   "zrodlo": "https://booksy.com/pl-pl/285951_zdrowa-odbudowa_fryzjer_4285_kobylka",
   "kategorie": [
     {
@@ -31,19 +31,19 @@
           "opis": "Usługa zawiera koloryzację odrostu do 3 cm na jeden kolor.\nUsługa zawiera położenie farby na odrost + melaksacja po całej długości włosa + modelowanie lub stylizacje.",
           "warianty": [
             {
-              "nazwa": "STAŁY KLIENT",
-              "cena": 250,
-              "cenaPromo": 225,
-              "najnizszaCena30d": 250,
+              "nazwa": "PIERWSZA WIZYTA",
+              "cena": 350,
+              "cenaPromo": 315,
+              "najnizszaCena30d": 350,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 120
             },
             {
-              "nazwa": "PIERWSZA WIZYTA",
-              "cena": 350,
-              "cenaPromo": 315,
-              "najnizszaCena30d": 350,
+              "nazwa": "STAŁY KLIENT",
+              "cena": 250,
+              "cenaPromo": 225,
+              "najnizszaCena30d": 250,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 120
@@ -61,10 +61,10 @@
           "opis": "Jeżeli Twój blond nie jest już chłodnym blondem, brąz przechodzi w rudości, a jeszcze nie chcesz ponawiać koloryzacji permanentnej i mieć mocno widocznego odrostu- ta usługa jest dla Ciebie! \n\nUsługa obejmuje tonowanie całej długości włosa, mycie i modelowanie.\n\nEfekt koloryzacji utrzymuje się około trzech miesięcy.\n\nKoloryzacja tonerami pokrywa około 70 % siwych włosów.",
           "warianty": [
             {
-              "nazwa": "Włosy do talii",
-              "cena": 350,
-              "cenaPromo": 315,
-              "najnizszaCena30d": 350,
+              "nazwa": "Włosy do łopatek",
+              "cena": 250,
+              "cenaPromo": 225,
+              "najnizszaCena30d": 250,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 90
@@ -79,10 +79,10 @@
               "czasMin": 90
             },
             {
-              "nazwa": "Włosy do łopatek",
-              "cena": 250,
-              "cenaPromo": 225,
-              "najnizszaCena30d": 250,
+              "nazwa": "Włosy do talii",
+              "cena": 350,
+              "cenaPromo": 315,
+              "najnizszaCena30d": 350,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 90
@@ -119,19 +119,19 @@
           "opis": "Wybierz tą usługę jeżeli pragniesz rozjaśnić swoje włosy o minimum 50 % pasemkami,  refleksami itp (babylights/highlights). Technikę ustalamy przed rozpoczęciem koloryzacji. \n\nW cenę wliczona jest również usługa mycia, tonowania i modelowania. \n\n \n\n \n\n**Do koloryzacji powyżej 500 zł strzyżenie jest gratis (opcja dostępna tylko u Agnieszki)&#xA0;**",
           "warianty": [
             {
-              "nazwa": "Włosy do łopatek",
-              "cena": 550,
-              "cenaPromo": 495,
-              "najnizszaCena30d": 550,
+              "nazwa": "Włosy do talii",
+              "cena": 650,
+              "cenaPromo": 585,
+              "najnizszaCena30d": 650,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 180
             },
             {
-              "nazwa": "Włosy do talii",
-              "cena": 650,
-              "cenaPromo": 585,
-              "najnizszaCena30d": 650,
+              "nazwa": "Włosy do łopatek",
+              "cena": 550,
+              "cenaPromo": 495,
+              "najnizszaCena30d": 550,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 180
@@ -198,15 +198,6 @@
           "opis": "Koloryzacja jednotonowa to pokrycie całych włosów farbą permanentną - jednym odcieniem farby po całej długości.",
           "warianty": [
             {
-              "nazwa": "Włosy do talii",
-              "cena": 399,
-              "cenaPromo": 359.1,
-              "najnizszaCena30d": 399,
-              "cenaTekst": null,
-              "odCeny": false,
-              "czasMin": 120
-            },
-            {
               "nazwa": "Włosy do łopatek",
               "cena": 340,
               "cenaPromo": 306,
@@ -220,6 +211,15 @@
               "cena": 290,
               "cenaPromo": 261,
               "najnizszaCena30d": 290,
+              "cenaTekst": null,
+              "odCeny": false,
+              "czasMin": 120
+            },
+            {
+              "nazwa": "Włosy do talii",
+              "cena": 399,
+              "cenaPromo": 359.1,
+              "najnizszaCena30d": 399,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 120
@@ -438,19 +438,19 @@
               "czasMin": 120
             },
             {
-              "nazwa": "Włosy do talii",
-              "cena": 300,
-              "cenaPromo": 270,
-              "najnizszaCena30d": 300,
+              "nazwa": "Włosy do łopatek",
+              "cena": 250,
+              "cenaPromo": 225,
+              "najnizszaCena30d": 250,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 150
             },
             {
-              "nazwa": "Włosy do łopatek",
-              "cena": 250,
-              "cenaPromo": 225,
-              "najnizszaCena30d": 250,
+              "nazwa": "Włosy do talii",
+              "cena": 300,
+              "cenaPromo": 270,
+              "najnizszaCena30d": 300,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 150
@@ -514,8 +514,8 @@
       "nazwa": "TRWAŁA REKONSTRUKCJA WŁOSA 💚",
       "uslugi": [
         {
-          "nazwa": "ZABIEG REKONSTRUKCJI WŁOSA (3-8 MIESIĘCY)",
-          "opis": "Konsultacja + czas na zabieg \n\n\nTRWAŁA REKONSTRUKCJA WŁOSA - to coś co nas wyróżnia! \nTwoje włosy nie muszą być ścięte. Muszą być odbudowane i to na kilka długich miesięcy ! \n\nMasz włosy, które kruszą się przy czesaniu, puszą się przy każdej wilgoci, są matowe, szorstkie i po rozjaśnianiu wyglądają jak siano? Próbowałaś masek, olejków i odżywek z drogerii i efekt znikał po pierwszym myciu?\n\nTrwała rekonstrukcja to nie jest kolejna odżywka. To profesjonalny zabieg odbudowy struktury włosa od środka.\n\nBoisz się efektu przylizania? U nas  go nie będzie (no chyba ,że chcesz :)\nEfekt końcowy i to co chcesz uzyskać  ustalamy razem na konsultacji przed samym zabiegiem. Chcesz włosy idealnie gładkie i proste? Zrobimy takie. Wolisz zachować naturalną objętość, falę i lekkość? Też możemy. To Ty decydujesz, jak mają wyglądać Twoje włosy po wyjściu z salonu.\n\nDlaczego u nas działa to inaczej?\nPracujemy  na 7 podstawowych zabiegach rekonstrukcji (keratyna,nanoplastia,bioplastia,nanobotoks ,tanina,botoks,kauteryzacja) ,ale nie robimy jednego, gotowego schematu dla wszystkich włosów - tylko dopasowujemy zabieg do Twoich potrzeb. \n\nInaczej odbuduję się włos cienki i łamliwy, inaczej gruby i porowaty po rozjaśnianiu, a inaczej taki, który potrzebuje nawilżenia, a nie obciążenia proteinami. Dzięki temu celujemy w prawdziwy problem, a nie tylko maskujemy go na powierzchni.\n\nPodczas wizyty najpierw diagnozujemy kondycję Twoich włosów, ich porowatość i stopień zniszczenia. Omawiamy efekt, jaki chcesz uzyskać, i dopiero potem dobieramy protokół zabiegu.\n\nEfekt po zabiegu:\n✅włosy wyraźnie mocniejsze i mniej łamliwe\n✅gładkość i blask bez obciążenia i bez efektu przylizania\n✅zachowana naturalna objętość, jeśli tego chcesz\n✅koniec z puszeniem i plątaniem\n✅miękkość, którą czujesz od razu przy dotyku\n✅kolor wygląda świeżej i trzyma się dłużej\n✅łatwiejsze układanie na co dzień\n⚫Istnieją również zabiegi, dzięki którym pozbędziecie się czarnych i ciemnych kolorów z włosów🟤\n\nDla kogo jest ten zabieg?\nDla Ciebie, jeśli masz włosy po rozjaśnianiu, koloryzacji, keratynie, prostowaniu, albo po prostu cienkie, delikatne i zniszczone codzienną stylizacją. To idealny ratunek przed kolejną koloryzacją, przed ślubem i wielkim wyjściem, albo gdy chcesz zapuścić włosy, a końcówki ciągle się łamią.\n\nW cenie wizyty otrzymujesz konsultację, diagnozę włosa, indywidualnie dobrany zabieg  oraz plan pielęgnacji domowej, żeby efekt utrzymał się jak najdłużej.\n\nNie ścinaj. Odbuduj po swojemu.\nUmów się na konsultację i ustalmy razem, jaki efekt będzie najlepszy dla Twoich włosów.\n\n---\n\n🌟Do ceny zabiegu może zostać doliczone 50-100 zł za gęstość \n🌟Od koloryzacji przed i po zabiegu musi minąć minimum 10 dni \n🌟Jeżeli planujesz pełną metamorfozę ZABIEG + KOLOR - najpierw wybierz zabieg :) \n\nDo zobaczenia !",
+          "nazwa": "WYBRANY ZABIEG REKONSTRUKCJI WŁOSA (3-8 MIESIĘCY)",
+          "opis": "Konsultacja + czas na zabieg (NANOPLASTIA|NANOPLASTIA DLA WŁOSÓW BLOND|TANINOPLASTIA|BIOPLASTIA|BOTOKS|NANOBOTOKS|KERATYNA)\n\n\nTRWAŁA REKONSTRUKCJA WŁOSA - to coś co nas wyróżnia! \nTwoje włosy nie muszą być ścięte. Muszą być odbudowane i to na kilka długich miesięcy ! \n\nMasz włosy, które kruszą się przy czesaniu, puszą się przy każdej wilgoci, są matowe, szorstkie i po rozjaśnianiu wyglądają jak siano? Próbowałaś masek, olejków i odżywek z drogerii i efekt znikał po pierwszym myciu?\n\nTrwała rekonstrukcja to nie jest kolejna odżywka. To profesjonalny zabieg odbudowy struktury włosa od środka.\n\nBoisz się efektu przylizania? U nas  go nie będzie (no chyba ,że chcesz :)\nEfekt końcowy i to co chcesz uzyskać  ustalamy razem na konsultacji przed samym zabiegiem. Chcesz włosy idealnie gładkie i proste? Zrobimy takie. Wolisz zachować naturalną objętość, falę i lekkość? Też możemy. To Ty decydujesz, jak mają wyglądać Twoje włosy po wyjściu z salonu.\n\nDlaczego u nas działa to inaczej?\nPracujemy  na 7 podstawowych zabiegach rekonstrukcji  ,ale nie robimy jednego, gotowego schematu dla wszystkich włosów - tylko dopasowujemy zabieg do Twoich potrzeb. \n\nInaczej odbuduję się włos cienki i łamliwy, inaczej gruby i porowaty po rozjaśnianiu, a inaczej taki, który potrzebuje nawilżenia, a nie obciążenia proteinami. Dzięki temu celujemy w prawdziwy problem, a nie tylko maskujemy go na powierzchni.\n\nPodczas wizyty najpierw diagnozujemy kondycję Twoich włosów, ich porowatość i stopień zniszczenia. Omawiamy efekt, jaki chcesz uzyskać, i dopiero potem dobieramy protokół zabiegu.\n\nEfekt po zabiegu:\n✅włosy wyraźnie mocniejsze i mniej łamliwe\n✅gładkość i blask bez obciążenia i bez efektu przylizania\n✅zachowana naturalna objętość, jeśli tego chcesz\n✅koniec z puszeniem i plątaniem\n✅miękkość, którą czujesz od razu przy dotyku\n✅kolor wygląda świeżej i trzyma się dłużej\n✅łatwiejsze układanie na co dzień\n⚫Istnieją również zabiegi, dzięki którym pozbędziecie się czarnych i ciemnych kolorów z włosów🟤\n\nDla kogo jest ten zabieg?\nDla Ciebie, jeśli masz włosy po rozjaśnianiu, koloryzacji, nadmiernym prostowaniu, albo po prostu cienkie, delikatne i zniszczone codzienną stylizacją. To idealny ratunek przed kolejną koloryzacją, przed ślubem i wielkim wyjściem, albo gdy chcesz zapuścić włosy, a końcówki ciągle się łamią.\n\nW cenie wizyty otrzymujesz konsultację, diagnozę włosa, indywidualnie dobrany zabieg  oraz plan pielęgnacji domowej, żeby efekt utrzymał się jak najdłużej.\n\nNie ścinaj. Odbuduj po swojemu.\nUmów się na konsultację i ustalmy razem, jaki efekt będzie najlepszy dla Twoich włosów.\n\n---\n\n🌟Do ceny zabiegu może zostać doliczone 50-100 zł za gęstość \n🌟Od koloryzacji przed i po zabiegu musi minąć minimum 10 dni \n🌟Jeżeli planujesz pełną metamorfozę ZABIEG + KOLOR - najpierw wybierz zabieg :) \n\nDo zobaczenia !",
           "warianty": [
             {
               "nazwa": "Włosy do ramion",
@@ -775,19 +775,19 @@
           "opis": "Serdecznie zapraszamy Cię na usługę czesania okazjonalnego. Ta opcja to czesanie prostych fryzur typu PROSTOWANIE, KARBOWANIE, LOKI, FALE. Pamiętaj ,aby umyć głowę dzień wcześniej i nie nakładaj zbyt mocno obciążających masek.\n\n**Istnieje również opcja czesania w pakiecie z makijażem, wybierz wtedy usługę 2W1.**",
           "warianty": [
             {
-              "nazwa": "Prostowanie włosów na lakier i wosk",
-              "cena": 100,
-              "cenaPromo": 90,
-              "najnizszaCena30d": 100,
+              "nazwa": "Fale lub loki na lakier",
+              "cena": 150,
+              "cenaPromo": null,
+              "najnizszaCena30d": null,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 60
             },
             {
-              "nazwa": "Fale lub loki na lakier",
-              "cena": 150,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
+              "nazwa": "Prostowanie włosów na lakier i wosk",
+              "cena": 100,
+              "cenaPromo": 90,
+              "najnizszaCena30d": 100,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 60
@@ -986,7 +986,7 @@
           "opis": "Jeżeli nie jesteś przekonana jaki zabieg lub kolor będzie dla Ciebie odpowiedni, zapraszamy na BEZPŁATNĄ I NIEZOBOWIĄZUJĄCĄ konsultację z naszym specjalistą od zabiegów i koloryzacji.",
           "warianty": [
             {
-              "nazwa": "KONSULTACJA (ZABIEG I/LUB KOLORYZACJA)",
+              "nazwa": "KONSULTACJA (KOLORYZACJA)",
               "cena": null,
               "cenaPromo": null,
               "najnizszaCena30d": null,
@@ -995,7 +995,7 @@
               "czasMin": 15
             },
             {
-              "nazwa": "KONSULTACJA (KOLORYZACJA)",
+              "nazwa": "KONSULTACJA (ZABIEG I/LUB KOLORYZACJA)",
               "cena": null,
               "cenaPromo": null,
               "najnizszaCena30d": null,
