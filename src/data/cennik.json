@@ -1,5 +1,5 @@
 {
-  "aktualizacja": "2026-12-29T14:11:41+01:00",
+  "aktualizacja": "2026-12-30T13:24:30+01:00",
   "zrodlo": "https://booksy.com/pl-pl/285951_zdrowa-odbudowa_fryzjer_4285_kobylka",
   "kategorie": [
     {
@@ -160,19 +160,19 @@
           "opis": "Usługa polega na rozjaśnianiu odrostu oraz koloryzacji reszty włosów tonerem. \n\nW cenę wlicza się również mycie oraz modelowanie. \n\n \n\n**Do koloryzacji powyżej 500 zł strzyżenie (opcja dostępna tylko u Agnieszki) w prezencie**",
           "warianty": [
             {
-              "nazwa": "Włosy do ramion",
-              "cena": 400,
-              "cenaPromo": 360,
-              "najnizszaCena30d": 400,
+              "nazwa": "Włosy do łopatek",
+              "cena": 550,
+              "cenaPromo": 495,
+              "najnizszaCena30d": 550,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 180
             },
             {
-              "nazwa": "Włosy do łopatek",
-              "cena": 550,
-              "cenaPromo": 495,
-              "najnizszaCena30d": 550,
+              "nazwa": "Włosy do ramion",
+              "cena": 400,
+              "cenaPromo": 360,
+              "najnizszaCena30d": 400,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 180
@@ -198,19 +198,19 @@
           "opis": "Koloryzacja jednotonowa to pokrycie całych włosów farbą permanentną - jednym odcieniem farby po całej długości.",
           "warianty": [
             {
-              "nazwa": "Włosy do łopatek",
-              "cena": 340,
-              "cenaPromo": 306,
-              "najnizszaCena30d": 340,
+              "nazwa": "Włosy do ramion",
+              "cena": 290,
+              "cenaPromo": 261,
+              "najnizszaCena30d": 290,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 120
             },
             {
-              "nazwa": "Włosy do ramion",
-              "cena": 290,
-              "cenaPromo": 261,
-              "najnizszaCena30d": 290,
+              "nazwa": "Włosy do łopatek",
+              "cena": 340,
+              "cenaPromo": 306,
+              "najnizszaCena30d": 340,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 120
@@ -234,19 +234,19 @@
           "opis": "**Koloryzacja wielotonowa** jest to technika koloryzacji (inaczej również koloryzacja 3D), w której stosuje się co najmniej dwa kolory bazowe. Dzięki tej koloryzacji kolor jest głębszy, bardziej naturalny i nie jest \"płaski\".  W tej usłudze wliczamy rówież farbowanie odrostu na inny kolor niż reszta włosów po długości. \n\n \n\n**Do koloryzacji powyżej 500 zł strzyżenie (opcja dostępna tylko u Agnieszki) w w prezencie**",
           "warianty": [
             {
-              "nazwa": "Włosy do talii",
-              "cena": 550,
-              "cenaPromo": 495,
-              "najnizszaCena30d": 550,
+              "nazwa": "Włosy do ramion",
+              "cena": 350,
+              "cenaPromo": 315,
+              "najnizszaCena30d": 350,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 120
             },
             {
-              "nazwa": "Włosy do ramion",
-              "cena": 350,
-              "cenaPromo": 315,
-              "najnizszaCena30d": 350,
+              "nazwa": "Włosy do talii",
+              "cena": 550,
+              "cenaPromo": 495,
+              "najnizszaCena30d": 550,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 120
@@ -393,19 +393,19 @@
           "opis": "Idealny zabieg, gdy Twoje włosy potrzebują  REGENERACJI, ale są jeszcze za słabe na mocniejsze zabiegi na gorąco ✨\n\nREKONSTRUKCJA  Premium - Rekonstrukcja w 2 krokach.\n\nTo nie jest keratyna. To nie jest prostowanie. To jest prawdziwa odbudowa włosa od środka.\n\nCo robią te 2 kroki?\n\nSTEP 1 - ANTI-POROSIDADE\nWchodzi głęboko we włos, uzupełnia ubytki, odbudowuje masę włosową i zamyka porowatość. To jest ten moment, kiedy włos przestaje być jak \"guma\" i \"siano\".\n\nSTEP 2 - SELAMENTO DE CUTÍCULAS\nDomyka łuskę, wygładza, daje błysk i chroni włos przed dalszym niszczeniem. Włos staje się miękki, mocny i w końcu się nie puszy.\n\nDla kogo jest ta regeneracja?\n\n✔️ Masz włosy zniszczone po rozjaśnianiu I farbowaniu lub innych zabiegach chemicznych \n✔️ Włosy Ci się łamią, są suche, matowe, szorstkie w dotyku\n✔️ Boisz się lub nie chcesz zabiegów z prostownicą \n✔️ Czujesz, że żadna maska z drogerii już nie działa\n\nJak wygląda zabieg?\nBez prostownicy. Bez wysokiej temperatury. Bez prostowania.\nTylko 2 kroki, 35-40 minut i włosy, które w końcu wyglądają jak zdrowe.\n\nEfekt zobaczysz od razu po pierwszym zabiegu - włosy miękkie, błyszczące, łatwiejsze do rozczesania, mniej się łamią, a przy  serii już  tylko 2-3 zabiegów - włosy wracają do życia na serio ✨",
           "warianty": [
             {
-              "nazwa": "Włosy do ramion",
-              "cena": 200,
-              "cenaPromo": 180,
-              "najnizszaCena30d": 150,
+              "nazwa": "Włosy do łopatek",
+              "cena": 250,
+              "cenaPromo": 225,
+              "najnizszaCena30d": 250,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 60
             },
             {
-              "nazwa": "Włosy do łopatek",
-              "cena": 250,
-              "cenaPromo": 225,
-              "najnizszaCena30d": 250,
+              "nazwa": "Włosy do ramion",
+              "cena": 200,
+              "cenaPromo": 180,
+              "najnizszaCena30d": 150,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 60
@@ -438,19 +438,19 @@
               "czasMin": 120
             },
             {
-              "nazwa": "Włosy do łopatek",
-              "cena": 250,
-              "cenaPromo": 225,
-              "najnizszaCena30d": 250,
+              "nazwa": "Włosy do talii",
+              "cena": 300,
+              "cenaPromo": 270,
+              "najnizszaCena30d": 300,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 150
             },
             {
-              "nazwa": "Włosy do talii",
-              "cena": 300,
-              "cenaPromo": 270,
-              "najnizszaCena30d": 300,
+              "nazwa": "Włosy do łopatek",
+              "cena": 250,
+              "cenaPromo": 225,
+              "najnizszaCena30d": 250,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 150
@@ -775,19 +775,19 @@
           "opis": "Serdecznie zapraszamy Cię na usługę czesania okazjonalnego. Ta opcja to czesanie prostych fryzur typu PROSTOWANIE, KARBOWANIE, LOKI, FALE. Pamiętaj ,aby umyć głowę dzień wcześniej i nie nakładaj zbyt mocno obciążających masek.\n\n**Istnieje również opcja czesania w pakiecie z makijażem, wybierz wtedy usługę 2W1.**",
           "warianty": [
             {
-              "nazwa": "Fale lub loki na lakier",
-              "cena": 150,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
+              "nazwa": "Prostowanie włosów na lakier i wosk",
+              "cena": 100,
+              "cenaPromo": 90,
+              "najnizszaCena30d": 100,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 60
             },
             {
-              "nazwa": "Prostowanie włosów na lakier i wosk",
-              "cena": 100,
-              "cenaPromo": 90,
-              "najnizszaCena30d": 100,
+              "nazwa": "Fale lub loki na lakier",
+              "cena": 150,
+              "cenaPromo": null,
+              "najnizszaCena30d": null,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 60
