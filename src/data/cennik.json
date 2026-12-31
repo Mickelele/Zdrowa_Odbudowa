@@ -1,7 +1,131 @@
 {
-  "aktualizacja": "2026-12-30T13:24:30+01:00",
+  "aktualizacja": "2026-12-31T13:46:51+01:00",
   "zrodlo": "https://booksy.com/pl-pl/285951_zdrowa-odbudowa_fryzjer_4285_kobylka",
   "kategorie": [
+    {
+      "nazwa": "STRZYŻENIE DAMSKIE",
+      "uslugi": [
+        {
+          "nazwa": "MYCIE + MODELOWANIE",
+          "opis": "Mycie włosów, maska nawilżająca i suszenie z modelowaniem na szczotkę.",
+          "warianty": [
+            {
+              "nazwa": "Włosy krótkie (do ucha)",
+              "cena": 65,
+              "cenaPromo": null,
+              "najnizszaCena30d": null,
+              "cenaTekst": null,
+              "odCeny": false,
+              "czasMin": 40
+            },
+            {
+              "nazwa": "Włosy do ramion",
+              "cena": 80,
+              "cenaPromo": 72,
+              "najnizszaCena30d": 80,
+              "cenaTekst": null,
+              "odCeny": false,
+              "czasMin": 45
+            },
+            {
+              "nazwa": "Włosy do łopatek i dłuższe",
+              "cena": 100,
+              "cenaPromo": 90,
+              "najnizszaCena30d": 100,
+              "cenaTekst": null,
+              "odCeny": false,
+              "czasMin": 50
+            },
+            {
+              "nazwa": "Włosy do talii i dłuższe",
+              "cena": 150,
+              "cenaPromo": null,
+              "najnizszaCena30d": null,
+              "cenaTekst": null,
+              "odCeny": false,
+              "czasMin": 90
+            }
+          ],
+          "zdjecia": [
+            "https://d375139ucebi94.cloudfront.net/region2/pl/285951/service_photos/9d0090da14114503a401e2214b51e47f.jpeg"
+          ]
+        },
+        {
+          "nazwa": "MYCIE + PODCIĘCIE KOŃCÓWEK",
+          "opis": "Usługa polega na umyciu włosów, nałożeniu maski regeneracyjnej i podcięciu ich na prosto (same końcówki maszynką na prosto).",
+          "warianty": [
+            {
+              "nazwa": "Włosy do talii",
+              "cena": 120,
+              "cenaPromo": null,
+              "najnizszaCena30d": null,
+              "cenaTekst": null,
+              "odCeny": false,
+              "czasMin": 60
+            },
+            {
+              "nazwa": "Włosy do łopatek i dłuższe",
+              "cena": 110,
+              "cenaPromo": 99,
+              "najnizszaCena30d": 110,
+              "cenaTekst": null,
+              "odCeny": false,
+              "czasMin": 60
+            }
+          ],
+          "zdjecia": [
+            "https://d375139ucebi94.cloudfront.net/region2/pl/285951/service_photos/0a070fa9fb244947bd3528b45734a487.jpeg"
+          ]
+        },
+        {
+          "nazwa": "STRZYŻENIE DAMSKIE ✂️",
+          "opis": "STRZYŻENIE + MYCIE + MODELOWANIE",
+          "warianty": [
+            {
+              "nazwa": "Strzyżenie samej grzywki BEZ MYCIA",
+              "cena": 40,
+              "cenaPromo": 36,
+              "najnizszaCena30d": 40,
+              "cenaTekst": null,
+              "odCeny": false,
+              "czasMin": 15
+            },
+            {
+              "nazwa": "Włosy krótkie (do ucha)",
+              "cena": 90,
+              "cenaPromo": null,
+              "najnizszaCena30d": null,
+              "cenaTekst": null,
+              "odCeny": false,
+              "czasMin": 45
+            },
+            {
+              "nazwa": "Włosy średnie (do ramion)",
+              "cena": 100,
+              "cenaPromo": 90,
+              "najnizszaCena30d": 100,
+              "cenaTekst": null,
+              "odCeny": false,
+              "czasMin": 45
+            },
+            {
+              "nazwa": "Włosy długie (do łopatek i dłuższe)",
+              "cena": 120,
+              "cenaPromo": 108,
+              "najnizszaCena30d": 120,
+              "cenaTekst": null,
+              "odCeny": false,
+              "czasMin": 60
+            }
+          ],
+          "zdjecia": [
+            "/cennik/strzyzenie/3.webp",
+            "/cennik/strzyzenie/2.webp",
+            "/cennik/strzyzenie/1.webp"
+          ]
+        }
+      ]
+    },
     {
       "nazwa": "KOLORYZACJA I DEKOLORYZACJA 🎨",
       "uslugi": [
@@ -28,7 +152,7 @@
         },
         {
           "nazwa": "ODROST BEZ ROZJAŚNIANIA",
-          "opis": "Usługa zawiera koloryzację odrostu do 3 cm na jeden kolor.\nUsługa zawiera położenie farby na odrost + melaksacja po całej długości włosa + modelowanie lub stylizacje.",
+          "opis": "Usługa zawiera koloryzację odrostu do 3 cm na jeden kolor.\nFarba na odrost + melaksacja po całej długości włosa + modelowanie",
           "warianty": [
             {
               "nazwa": "PIERWSZA WIZYTA",
@@ -60,6 +184,15 @@
           "nazwa": "TYLKO TONOWANIE",
           "opis": "Jeżeli Twój blond nie jest już chłodnym blondem, brąz przechodzi w rudości, a jeszcze nie chcesz ponawiać koloryzacji permanentnej i mieć mocno widocznego odrostu- ta usługa jest dla Ciebie! \n\nUsługa obejmuje tonowanie całej długości włosa, mycie i modelowanie.\n\nEfekt koloryzacji utrzymuje się około trzech miesięcy.\n\nKoloryzacja tonerami pokrywa około 70 % siwych włosów.",
           "warianty": [
+            {
+              "nazwa": "Włosy do ucha i krótsze",
+              "cena": 150,
+              "cenaPromo": null,
+              "najnizszaCena30d": null,
+              "cenaTekst": null,
+              "odCeny": false,
+              "czasMin": 60
+            },
             {
               "nazwa": "Włosy do łopatek",
               "cena": 250,
@@ -116,16 +249,16 @@
         },
         {
           "nazwa": "BALEJAŻ | REFLEKSY | MOCNE  POJAŚNIENIA",
-          "opis": "Wybierz tą usługę jeżeli pragniesz rozjaśnić swoje włosy o minimum 50 % pasemkami,  refleksami itp (babylights/highlights). Technikę ustalamy przed rozpoczęciem koloryzacji. \n\nW cenę wliczona jest również usługa mycia, tonowania i modelowania. \n\n \n\n \n\n**Do koloryzacji powyżej 500 zł strzyżenie jest gratis (opcja dostępna tylko u Agnieszki)&#xA0;**",
+          "opis": "Wybierz tą usługę jeżeli pragniesz rozjaśnić swoje włosy o minimum 50 % pasemkami,  refleksami itp (babylights/highlights). Technikę ustalamy przed rozpoczęciem koloryzacji. \n\nW cenę wliczona jest również usługa mycia, tonowania i modelowania. \n\n \n\n \n\n**Do koloryzacji powyżej 500 zł strzyżenie jest gratis&#xA0;**",
           "warianty": [
             {
-              "nazwa": "Włosy do talii",
-              "cena": 650,
-              "cenaPromo": 585,
-              "najnizszaCena30d": 650,
+              "nazwa": "Włosy do ucha i krótsze",
+              "cena": 350,
+              "cenaPromo": null,
+              "najnizszaCena30d": null,
               "cenaTekst": null,
               "odCeny": false,
-              "czasMin": 180
+              "czasMin": 150
             },
             {
               "nazwa": "Włosy do łopatek",
@@ -144,6 +277,15 @@
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 180
+            },
+            {
+              "nazwa": "Włosy do talii",
+              "cena": 650,
+              "cenaPromo": 585,
+              "najnizszaCena30d": 650,
+              "cenaTekst": null,
+              "odCeny": false,
+              "czasMin": 180
             }
           ],
           "zdjecia": [
@@ -157,22 +299,31 @@
         },
         {
           "nazwa": "ODROST BLOND | POJAŚNIENIA CAŁOŚCIOWE | GLOBAL",
-          "opis": "Usługa polega na rozjaśnianiu odrostu oraz koloryzacji reszty włosów tonerem. \n\nW cenę wlicza się również mycie oraz modelowanie. \n\n \n\n**Do koloryzacji powyżej 500 zł strzyżenie (opcja dostępna tylko u Agnieszki) w prezencie**",
+          "opis": "Usługa polega na rozjaśnianiu odrostu oraz koloryzacji reszty włosów tonerem. \n\nW cenę wlicza się również mycie oraz modelowanie. \n\n \n\n**Do koloryzacji powyżej 500 zł strzyżenie w prezencie**",
           "warianty": [
             {
-              "nazwa": "Włosy do łopatek",
-              "cena": 550,
-              "cenaPromo": 495,
-              "najnizszaCena30d": 550,
+              "nazwa": "Włosy krótkie (do ucha)",
+              "cena": 300,
+              "cenaPromo": null,
+              "najnizszaCena30d": null,
               "cenaTekst": null,
               "odCeny": false,
-              "czasMin": 180
+              "czasMin": 150
             },
             {
               "nazwa": "Włosy do ramion",
               "cena": 400,
               "cenaPromo": 360,
               "najnizszaCena30d": 400,
+              "cenaTekst": null,
+              "odCeny": false,
+              "czasMin": 180
+            },
+            {
+              "nazwa": "Włosy do łopatek",
+              "cena": 550,
+              "cenaPromo": 495,
+              "najnizszaCena30d": 550,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 180
@@ -198,19 +349,28 @@
           "opis": "Koloryzacja jednotonowa to pokrycie całych włosów farbą permanentną - jednym odcieniem farby po całej długości.",
           "warianty": [
             {
-              "nazwa": "Włosy do ramion",
-              "cena": 290,
-              "cenaPromo": 261,
-              "najnizszaCena30d": 290,
+              "nazwa": "Włosy krótkie do ucha",
+              "cena": 200,
+              "cenaPromo": null,
+              "najnizszaCena30d": null,
               "cenaTekst": null,
               "odCeny": false,
-              "czasMin": 120
+              "czasMin": 90
             },
             {
               "nazwa": "Włosy do łopatek",
               "cena": 340,
               "cenaPromo": 306,
               "najnizszaCena30d": 340,
+              "cenaTekst": null,
+              "odCeny": false,
+              "czasMin": 120
+            },
+            {
+              "nazwa": "Włosy do ramion",
+              "cena": 290,
+              "cenaPromo": 261,
+              "najnizszaCena30d": 290,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 120
@@ -231,16 +391,16 @@
         },
         {
           "nazwa": "KOLORYZACJA WIELOTONOWA | OMBRE | SOMBRE",
-          "opis": "**Koloryzacja wielotonowa** jest to technika koloryzacji (inaczej również koloryzacja 3D), w której stosuje się co najmniej dwa kolory bazowe. Dzięki tej koloryzacji kolor jest głębszy, bardziej naturalny i nie jest \"płaski\".  W tej usłudze wliczamy rówież farbowanie odrostu na inny kolor niż reszta włosów po długości. \n\n \n\n**Do koloryzacji powyżej 500 zł strzyżenie (opcja dostępna tylko u Agnieszki) w w prezencie**",
+          "opis": "**Koloryzacja wielotonowa** jest to technika koloryzacji (inaczej również koloryzacja 3D), w której stosuje się co najmniej dwa kolory bazowe. Dzięki tej koloryzacji kolor jest głębszy, bardziej naturalny i nie jest \"płaski\".  W tej usłudze wliczamy rówież farbowanie odrostu na inny kolor niż reszta włosów po długości. \n\n \n\n**Do koloryzacji powyżej 500 zł strzyżenie  w prezencie**",
           "warianty": [
             {
-              "nazwa": "Włosy do ramion",
-              "cena": 350,
-              "cenaPromo": 315,
-              "najnizszaCena30d": 350,
+              "nazwa": "Włosy krótkie (do ucha)",
+              "cena": 290,
+              "cenaPromo": null,
+              "najnizszaCena30d": null,
               "cenaTekst": null,
               "odCeny": false,
-              "czasMin": 120
+              "czasMin": 100
             },
             {
               "nazwa": "Włosy do talii",
@@ -256,6 +416,15 @@
               "cena": 450,
               "cenaPromo": 405,
               "najnizszaCena30d": 450,
+              "cenaTekst": null,
+              "odCeny": false,
+              "czasMin": 120
+            },
+            {
+              "nazwa": "Włosy do ramion",
+              "cena": 350,
+              "cenaPromo": 315,
+              "najnizszaCena30d": 350,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 120
@@ -393,19 +562,19 @@
           "opis": "Idealny zabieg, gdy Twoje włosy potrzebują  REGENERACJI, ale są jeszcze za słabe na mocniejsze zabiegi na gorąco ✨\n\nREKONSTRUKCJA  Premium - Rekonstrukcja w 2 krokach.\n\nTo nie jest keratyna. To nie jest prostowanie. To jest prawdziwa odbudowa włosa od środka.\n\nCo robią te 2 kroki?\n\nSTEP 1 - ANTI-POROSIDADE\nWchodzi głęboko we włos, uzupełnia ubytki, odbudowuje masę włosową i zamyka porowatość. To jest ten moment, kiedy włos przestaje być jak \"guma\" i \"siano\".\n\nSTEP 2 - SELAMENTO DE CUTÍCULAS\nDomyka łuskę, wygładza, daje błysk i chroni włos przed dalszym niszczeniem. Włos staje się miękki, mocny i w końcu się nie puszy.\n\nDla kogo jest ta regeneracja?\n\n✔️ Masz włosy zniszczone po rozjaśnianiu I farbowaniu lub innych zabiegach chemicznych \n✔️ Włosy Ci się łamią, są suche, matowe, szorstkie w dotyku\n✔️ Boisz się lub nie chcesz zabiegów z prostownicą \n✔️ Czujesz, że żadna maska z drogerii już nie działa\n\nJak wygląda zabieg?\nBez prostownicy. Bez wysokiej temperatury. Bez prostowania.\nTylko 2 kroki, 35-40 minut i włosy, które w końcu wyglądają jak zdrowe.\n\nEfekt zobaczysz od razu po pierwszym zabiegu - włosy miękkie, błyszczące, łatwiejsze do rozczesania, mniej się łamią, a przy  serii już  tylko 2-3 zabiegów - włosy wracają do życia na serio ✨",
           "warianty": [
             {
-              "nazwa": "Włosy do łopatek",
-              "cena": 250,
-              "cenaPromo": 225,
-              "najnizszaCena30d": 250,
+              "nazwa": "Włosy do ramion",
+              "cena": 200,
+              "cenaPromo": 180,
+              "najnizszaCena30d": 150,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 60
             },
             {
-              "nazwa": "Włosy do ramion",
-              "cena": 200,
-              "cenaPromo": 180,
-              "najnizszaCena30d": 150,
+              "nazwa": "Włosy do łopatek",
+              "cena": 250,
+              "cenaPromo": 225,
+              "najnizszaCena30d": 250,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 60
@@ -562,171 +731,6 @@
             "https://d375139ucebi94.cloudfront.net/region2/pl/285951/service_photos/f9d76918a06b4855b64499a1e8dd71e6.jpeg",
             "https://d375139ucebi94.cloudfront.net/region2/pl/285951/service_photos/b54f07bb715a4a6094596486f0643efd.jpeg"
           ]
-        },
-        {
-          "nazwa": "REKONSTRUKCJA WŁOSÓW |TRUDNE PRZYPADKI |HYBRYDY|",
-          "opis": "KONSULTACJA + CZAS NA WYKONANIE ZABIEGU TRWAŁEJ REKONSTRUKCJI WŁOSA\n\n\nHYBRYDOWA REKONSTRUKCJA WŁOSA - PRZYPADKI TRUDNE\nDla włosów zniszczonych, gumowatych i mocno kręconych. Gdy zwykły zabieg to za mało❌🌱\n\nTo jest usługa dla Ciebie, jeśli słyszałaś już: \"tych włosów nie da się uratować, trzeba ściąć\". Albo jeśli masz włosy tak mocno kręcone, porowate i puszące się, że żaden zabieg nie dał Ci efektu, jakiego chciałaś.\n\nWłosy po wielokrotnym rozjaśnianiu, spalony blond, kruszenie, gumowatość po zmoczeniu, łamanie się na całej długości, suche i szorstkie loki, które nie chcą się ułożyć. Z takimi włosami pracujemy na co dzień.\n\nNa czym polega zabieg hybrydowy?\nNie robimy jednego zabiegu. Tylko pracujemy  na kilku  zabiegach rekonstrukcji i łączymy je w indywidualne HYBRYDY.\n\nDzięki temu w jednej wizycie możemy jednocześnie odbudować strukturę włosa od środka, uzupełnić ubytki, domknąć łuskę, nawilżyć i zabezpieczyć włos na zewnątrz. Celujemy dokładnie w to, czego Twój włos potrzebuje w danym miejscu, bo inne potrzeby ma odrost, inne środek, a inne zniszczone końce.\n\nEfekt ustalamy indywidualnie. \nNa konsultacji przed zabiegiem omawiamy wszystko: czy chcesz zachować swój naturalny skręt i tylko go ujarzmić, wygładzić i odżywić, czy chcesz mocnego wyprostowania i tafli. Czy chcesz objętość, czy włosy bardziej przylegające.\n\nPrzy mocno kręconych włosach nie obiecujemy cudu prostych włosów bez utraty objętości, jeśli tego nie chcesz. Obiecujemy kontrolę nad puszeniem, miękkość, blask i włosy, które w końcu da się rozczesać i ułożyć.\n\nEfekty po zabiegu hybrydowym:\n❌zatrzymane kruszenie i łamliwość\n✅włosy mocniejsze, bardziej elastyczne, nie gumowate\n✅ujarzmione puszenie nawet przy wilgoci\n✅lok skręcony, ale miękki i błyszczący, albo gładka tafla, zależnie od ustaleń\n✅brak obciążenia i brak przylizania przy nasadzie\n✅kolor i blond wyglądają zdrowiej i czyściej\n✅włosy, które możesz zapuszczać, zamiast ciągle ścinać\n\nDla kogo?\n👉włosy mocno zniszczone po rozjaśnianiu i koloryzacjach\n👉włosy gumowate, ciągnące się, kruszące\n👉włosy mocno kręcone, porowate, puszące się\n👉włosy po nieudanej keratynie, nanoplastii lub trwałej\n👉klientki, które chcą ratować długość za wszelką cenę\n\nWizyta zaczyna się od dokładnej diagnozy i konsultacji. Jeśli uznamy, że włos wymaga najpierw przygotowania albo podcięcia najbardziej zniszczonych końców, powiemy Ci to wprost przed zabiegiem. Bez naciągania i bez obietnic bez pokrycia.\n\nW cenie masz konsultację, diagnozę, indywidualnie stworzoną hybrydę z  oraz plan pielęgnacji domowej i plan dalszej odbudowy.\nEfekty utrzymują się nawet do 12 miesięcy - w zależności od zabiegu i stanu włosów. \n\nMasz trudny przypadek? To właśnie nasza  specjalizacja.\nUmów się i sprawdźmy, co da się uratować.\n\n🌟Od koloryzacji musi upłynąć minimum 10 dni \n🌟Do zabiegu może zostać doliczone 50-100 zł w zależności od jego gęstości",
-          "warianty": [
-            {
-              "nazwa": "Włosy do ramion",
-              "cena": 600,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
-              "cenaTekst": null,
-              "odCeny": false,
-              "czasMin": 150
-            },
-            {
-              "nazwa": "Włosy do łopatek",
-              "cena": 750,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
-              "cenaTekst": null,
-              "odCeny": false,
-              "czasMin": 180
-            },
-            {
-              "nazwa": "Włosy do talii",
-              "cena": 950,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
-              "cenaTekst": null,
-              "odCeny": false,
-              "czasMin": 210
-            },
-            {
-              "nazwa": "Włosy dłuższe",
-              "cena": null,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
-              "cenaTekst": "Zmienna",
-              "odCeny": false,
-              "czasMin": 240
-            }
-          ],
-          "zdjecia": [
-            "/cennik/rekonstrukcjatrudneprzypadki/2.webp",
-            "/cennik/rekonstrukcjatrudneprzypadki/1.webp",
-            "/cennik/rekonstrukcjatrudneprzypadki/4.webp",
-            "/cennik/rekonstrukcjatrudneprzypadki/3.webp",
-            "/cennik/rekonstrukcjatrudneprzypadki/5.webp",
-            "/cennik/rekonstrukcjatrudneprzypadki/6.webp"
-          ]
-        }
-      ]
-    },
-    {
-      "nazwa": "STRZYŻENIE DAMSKIE",
-      "uslugi": [
-        {
-          "nazwa": "MYCIE + MODELOWANIE",
-          "opis": "Mycie włosów, maska nawilżająca i suszenie z modelowaniem, prostowaniem lub stylizacja.",
-          "warianty": [
-            {
-              "nazwa": "Włosy do ramion",
-              "cena": 80,
-              "cenaPromo": 72,
-              "najnizszaCena30d": 80,
-              "cenaTekst": null,
-              "odCeny": false,
-              "czasMin": 45
-            },
-            {
-              "nazwa": "Włosy do łopatek i dłuższe",
-              "cena": 100,
-              "cenaPromo": 90,
-              "najnizszaCena30d": 100,
-              "cenaTekst": null,
-              "odCeny": false,
-              "czasMin": 50
-            },
-            {
-              "nazwa": "Włosy do talii i dłuższe",
-              "cena": 150,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
-              "cenaTekst": null,
-              "odCeny": false,
-              "czasMin": 90
-            }
-          ],
-          "zdjecia": [
-            "https://d375139ucebi94.cloudfront.net/region2/pl/285951/service_photos/5b64a80324034266b2dac7c9c4aabbf9.jpeg"
-          ]
-        },
-        {
-          "nazwa": "MYCIE + PODCIĘCIE KOŃCÓWEK + MODELOWANIE",
-          "opis": "Usługa polega na umyciu włosów i podcięciu ich na prosto (same końcówki maszynką na prosto).",
-          "warianty": [
-            {
-              "nazwa": "Włosy do ramion",
-              "cena": 99,
-              "cenaPromo": 89.1,
-              "najnizszaCena30d": 99,
-              "cenaTekst": null,
-              "odCeny": false,
-              "czasMin": 40
-            },
-            {
-              "nazwa": "Włosy do łopatek i dłuższe",
-              "cena": 110,
-              "cenaPromo": 99,
-              "najnizszaCena30d": 110,
-              "cenaTekst": null,
-              "odCeny": false,
-              "czasMin": 60
-            },
-            {
-              "nazwa": "Włosy do talii",
-              "cena": 120,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
-              "cenaTekst": null,
-              "odCeny": false,
-              "czasMin": 60
-            }
-          ],
-          "zdjecia": [
-            "https://d375139ucebi94.cloudfront.net/region2/pl/285951/service_photos/398983948acc4f3d8aad496824ecf8b5.jpeg"
-          ]
-        },
-        {
-          "nazwa": "STRZYŻENIE DAMSKIE ✂️",
-          "opis": "STRZYŻENIE + MYCIE + MODELOWANIE\n\nZastrzegamy sobie możliwość doliczenia 50 zł do dodatkowej gęstości lub długości włosa.\n\nUWAGA - nie strzyżemy fryzur na włosach bardzo krótkich.",
-          "warianty": [
-            {
-              "nazwa": "Strzyżenie samej grzywki BEZ MYCIA",
-              "cena": 40,
-              "cenaPromo": 36,
-              "najnizszaCena30d": 40,
-              "cenaTekst": null,
-              "odCeny": false,
-              "czasMin": 15
-            },
-            {
-              "nazwa": "Włosy do ramion",
-              "cena": 100,
-              "cenaPromo": 90,
-              "najnizszaCena30d": 100,
-              "cenaTekst": null,
-              "odCeny": false,
-              "czasMin": 40
-            },
-            {
-              "nazwa": "Włosy do łopatek i dłuższe",
-              "cena": 120,
-              "cenaPromo": 108,
-              "najnizszaCena30d": 120,
-              "cenaTekst": null,
-              "odCeny": false,
-              "czasMin": 60
-            }
-          ],
-          "zdjecia": [
-            "/cennik/strzyzenie/3.webp",
-            "/cennik/strzyzenie/2.webp",
-            "/cennik/strzyzenie/1.webp"
-          ]
         }
       ]
     },
@@ -775,19 +779,19 @@
           "opis": "Serdecznie zapraszamy Cię na usługę czesania okazjonalnego. Ta opcja to czesanie prostych fryzur typu PROSTOWANIE, KARBOWANIE, LOKI, FALE. Pamiętaj ,aby umyć głowę dzień wcześniej i nie nakładaj zbyt mocno obciążających masek.\n\n**Istnieje również opcja czesania w pakiecie z makijażem, wybierz wtedy usługę 2W1.**",
           "warianty": [
             {
-              "nazwa": "Prostowanie włosów na lakier i wosk",
-              "cena": 100,
-              "cenaPromo": 90,
-              "najnizszaCena30d": 100,
+              "nazwa": "Fale lub loki na lakier",
+              "cena": 150,
+              "cenaPromo": null,
+              "najnizszaCena30d": null,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 60
             },
             {
-              "nazwa": "Fale lub loki na lakier",
-              "cena": 150,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
+              "nazwa": "Prostowanie włosów na lakier i wosk",
+              "cena": 100,
+              "cenaPromo": 90,
+              "najnizszaCena30d": 100,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 60
