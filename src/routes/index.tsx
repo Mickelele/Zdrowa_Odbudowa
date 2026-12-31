@@ -43,6 +43,9 @@ const services: { title: string; desc: string; tab: string; link?: string }[] = 
   { title: "Vouchery prezentowe", desc: "Podaruj bliskiej osobie chwilę dla siebie. Zyskaj do 10% wartości vouchera w prezencie.", tab: "vouchery" },
 ];
 
+/** Sekcja "Nasz zespół" (i link "Zespół" w menu) jest ukryta – ustaw true, żeby ją przywrócić. */
+const SHOW_TEAM: boolean = false;
+
 const team = [
   { name: "Edyta", role: "fryzury okolicznościowe, zabiegi na włosy", photo: "/zespol/edyta.webp" },
   { name: "Agnieszka", role: "koloryzacja, strzyżenie", photo: "/zespol/agnieszka.webp" },
@@ -265,7 +268,7 @@ function SectionTitle({ kicker, title }: { kicker?: string; title: string }) {
 }
 
 const nav = [
-  ["Zespół", "#o-nas"], ["Usługi", "#uslugi"], ["Cennik", "#cennik"], ["Efekty", "#efekty"],
+  ...(SHOW_TEAM ? [["Zespół", "#o-nas"]] : []), ["Usługi", "#uslugi"], ["Cennik", "#cennik"], ["Efekty", "#efekty"],
   ["FAQ", "#faq"], ["Kontakt", "#kontakt"],
 ];
 
@@ -517,6 +520,7 @@ function Index() {
       )}
 
       {/* O NAS */}
+      {SHOW_TEAM && (
       <section id="o-nas" className="py-20">
         <div className="mx-auto max-w-7xl px-5">
           <SectionTitle kicker="Poznajmy się" title="Nasz zespół" />
@@ -539,6 +543,7 @@ function Index() {
           </div>
         </div>
       </section>
+      )}
 
       {/* OPINIE */}
       <section className="bg-secondary py-20">
