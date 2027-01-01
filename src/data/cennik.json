@@ -1,5 +1,5 @@
 {
-  "aktualizacja": "2026-12-31T13:46:51+01:00",
+  "aktualizacja": "2027-01-01T14:17:09+01:00",
   "zrodlo": "https://booksy.com/pl-pl/285951_zdrowa-odbudowa_fryzjer_4285_kobylka",
   "kategorie": [
     {
@@ -55,19 +55,19 @@
           "opis": "Usługa polega na umyciu włosów, nałożeniu maski regeneracyjnej i podcięciu ich na prosto (same końcówki maszynką na prosto).",
           "warianty": [
             {
-              "nazwa": "Włosy do talii",
-              "cena": 120,
-              "cenaPromo": null,
-              "najnizszaCena30d": null,
+              "nazwa": "Włosy do łopatek i dłuższe",
+              "cena": 110,
+              "cenaPromo": 99,
+              "najnizszaCena30d": 110,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 60
             },
             {
-              "nazwa": "Włosy do łopatek i dłuższe",
-              "cena": 110,
-              "cenaPromo": 99,
-              "najnizszaCena30d": 110,
+              "nazwa": "Włosy do talii",
+              "cena": 120,
+              "cenaPromo": null,
+              "najnizszaCena30d": null,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 60
@@ -155,19 +155,19 @@
           "opis": "Usługa zawiera koloryzację odrostu do 3 cm na jeden kolor.\nFarba na odrost + melaksacja po całej długości włosa + modelowanie",
           "warianty": [
             {
-              "nazwa": "PIERWSZA WIZYTA",
-              "cena": 350,
-              "cenaPromo": 315,
-              "najnizszaCena30d": 350,
+              "nazwa": "STAŁY KLIENT",
+              "cena": 250,
+              "cenaPromo": 225,
+              "najnizszaCena30d": 250,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 120
             },
             {
-              "nazwa": "STAŁY KLIENT",
-              "cena": 250,
-              "cenaPromo": 225,
-              "najnizszaCena30d": 250,
+              "nazwa": "PIERWSZA WIZYTA",
+              "cena": 350,
+              "cenaPromo": 315,
+              "najnizszaCena30d": 350,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 120
@@ -194,19 +194,19 @@
               "czasMin": 60
             },
             {
-              "nazwa": "Włosy do łopatek",
-              "cena": 250,
-              "cenaPromo": 225,
-              "najnizszaCena30d": 250,
+              "nazwa": "Włosy do ramion",
+              "cena": 170,
+              "cenaPromo": 153,
+              "najnizszaCena30d": 170,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 90
             },
             {
-              "nazwa": "Włosy do ramion",
-              "cena": 170,
-              "cenaPromo": 153,
-              "najnizszaCena30d": 170,
+              "nazwa": "Włosy do łopatek",
+              "cena": 250,
+              "cenaPromo": 225,
+              "najnizszaCena30d": 250,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 90
@@ -261,19 +261,19 @@
               "czasMin": 150
             },
             {
-              "nazwa": "Włosy do łopatek",
-              "cena": 550,
-              "cenaPromo": 495,
-              "najnizszaCena30d": 550,
+              "nazwa": "Włosy do ramion",
+              "cena": 450,
+              "cenaPromo": 405,
+              "najnizszaCena30d": 450,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 180
             },
             {
-              "nazwa": "Włosy do ramion",
-              "cena": 450,
-              "cenaPromo": 405,
-              "najnizszaCena30d": 450,
+              "nazwa": "Włosy do łopatek",
+              "cena": 550,
+              "cenaPromo": 495,
+              "najnizszaCena30d": 550,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 180
@@ -358,10 +358,10 @@
               "czasMin": 90
             },
             {
-              "nazwa": "Włosy do łopatek",
-              "cena": 340,
-              "cenaPromo": 306,
-              "najnizszaCena30d": 340,
+              "nazwa": "Włosy do talii",
+              "cena": 399,
+              "cenaPromo": 359.1,
+              "najnizszaCena30d": 399,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 120
@@ -376,10 +376,10 @@
               "czasMin": 120
             },
             {
-              "nazwa": "Włosy do talii",
-              "cena": 399,
-              "cenaPromo": 359.1,
-              "najnizszaCena30d": 399,
+              "nazwa": "Włosy do łopatek",
+              "cena": 340,
+              "cenaPromo": 306,
+              "najnizszaCena30d": 340,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 120
@@ -403,15 +403,6 @@
               "czasMin": 100
             },
             {
-              "nazwa": "Włosy do talii",
-              "cena": 550,
-              "cenaPromo": 495,
-              "najnizszaCena30d": 550,
-              "cenaTekst": null,
-              "odCeny": false,
-              "czasMin": 120
-            },
-            {
               "nazwa": "Włosy do łopatek",
               "cena": 450,
               "cenaPromo": 405,
@@ -425,6 +416,15 @@
               "cena": 350,
               "cenaPromo": 315,
               "najnizszaCena30d": 350,
+              "cenaTekst": null,
+              "odCeny": false,
+              "czasMin": 120
+            },
+            {
+              "nazwa": "Włosy do talii",
+              "cena": 550,
+              "cenaPromo": 495,
+              "najnizszaCena30d": 550,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 120
@@ -562,19 +562,19 @@
           "opis": "Idealny zabieg, gdy Twoje włosy potrzebują  REGENERACJI, ale są jeszcze za słabe na mocniejsze zabiegi na gorąco ✨\n\nREKONSTRUKCJA  Premium - Rekonstrukcja w 2 krokach.\n\nTo nie jest keratyna. To nie jest prostowanie. To jest prawdziwa odbudowa włosa od środka.\n\nCo robią te 2 kroki?\n\nSTEP 1 - ANTI-POROSIDADE\nWchodzi głęboko we włos, uzupełnia ubytki, odbudowuje masę włosową i zamyka porowatość. To jest ten moment, kiedy włos przestaje być jak \"guma\" i \"siano\".\n\nSTEP 2 - SELAMENTO DE CUTÍCULAS\nDomyka łuskę, wygładza, daje błysk i chroni włos przed dalszym niszczeniem. Włos staje się miękki, mocny i w końcu się nie puszy.\n\nDla kogo jest ta regeneracja?\n\n✔️ Masz włosy zniszczone po rozjaśnianiu I farbowaniu lub innych zabiegach chemicznych \n✔️ Włosy Ci się łamią, są suche, matowe, szorstkie w dotyku\n✔️ Boisz się lub nie chcesz zabiegów z prostownicą \n✔️ Czujesz, że żadna maska z drogerii już nie działa\n\nJak wygląda zabieg?\nBez prostownicy. Bez wysokiej temperatury. Bez prostowania.\nTylko 2 kroki, 35-40 minut i włosy, które w końcu wyglądają jak zdrowe.\n\nEfekt zobaczysz od razu po pierwszym zabiegu - włosy miękkie, błyszczące, łatwiejsze do rozczesania, mniej się łamią, a przy  serii już  tylko 2-3 zabiegów - włosy wracają do życia na serio ✨",
           "warianty": [
             {
-              "nazwa": "Włosy do ramion",
-              "cena": 200,
-              "cenaPromo": 180,
-              "najnizszaCena30d": 150,
+              "nazwa": "Włosy do łopatek",
+              "cena": 250,
+              "cenaPromo": 225,
+              "najnizszaCena30d": 250,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 60
             },
             {
-              "nazwa": "Włosy do łopatek",
-              "cena": 250,
-              "cenaPromo": 225,
-              "najnizszaCena30d": 250,
+              "nazwa": "Włosy do ramion",
+              "cena": 200,
+              "cenaPromo": 180,
+              "najnizszaCena30d": 150,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 60
@@ -851,19 +851,19 @@
               "czasMin": 60
             },
             {
-              "nazwa": "MAKIJAŻ  OKOLICZNOŚCIOWY",
-              "cena": 280,
-              "cenaPromo": 252,
-              "najnizszaCena30d": 280,
+              "nazwa": "MAKIJAŻ ŚLUBNY / PRÓBA",
+              "cena": 300,
+              "cenaPromo": 270,
+              "najnizszaCena30d": 300,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 90
             },
             {
-              "nazwa": "MAKIJAŻ ŚLUBNY / PRÓBA",
-              "cena": 300,
-              "cenaPromo": 270,
-              "najnizszaCena30d": 300,
+              "nazwa": "MAKIJAŻ  OKOLICZNOŚCIOWY",
+              "cena": 280,
+              "cenaPromo": 252,
+              "najnizszaCena30d": 280,
               "cenaTekst": null,
               "odCeny": false,
               "czasMin": 90
